@@ -1,0 +1,23 @@
+# requirements.txt
+# Hospital Mortality Prediction Pipeline
+#
+# Versions recorded at the time of the original notebook execution
+# (cell import output):
+#   shap==0.51.0 | scikit-learn==1.8.0 | xgboost==3.2.0
+#
+# To install: pip install -r requirements.txt
+
+boruta
+glob2
+matplotlib
+numpy
+pandas
+requests
+scikit-learn==1.8.0
+scipy
+seaborn
+shap==0.51.0
+xgboost==3.2.0
+openpyxl
+ipykernel
+notebook

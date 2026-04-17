@@ -8,7 +8,6 @@
 # To install: pip install -r requirements.txt
 
 boruta
-glob2
 matplotlib
 numpy
 pandas

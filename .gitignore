@@ -1,0 +1,66 @@
+# =============================================================
+#  .gitignore — Hospital Mortality Prediction Pipeline
+#  NEVER commit the files listed here.
+# =============================================================
+
+# -------------------------------------
+# PATIENT DATA (LGPD / HIPAA)
+# Contain identifiable clinical information
+# -------------------------------------
+dataset_2022-2023/
+dataset_2024-2025/
+
+# ICD list (may contain internal institutional mappings)
+ListaCIDs.xlsx
+
+# -------------------------------------
+# TRAINED MODELS (Pickle)
+# .pkl files may contain training data subsets
+# embedded in sklearn/XGBoost structures (e.g. feature names,
+# calibration values). Not for public distribution.
+# -------------------------------------
+modelos_boruta/
+modelos_full/
+*.pkl
+*.pickle
+boruta_obito_results*.pkl
+melhores_modelos*.pkl
+
+# -------------------------------------
+# INTERMEDIATE OUTPUTS
+# May contain statistics traceable to individual records
+# -------------------------------------
+missing_*.csv
+tabela_equidade*.csv
+performance_subgrupo*.csv
+
+# -------------------------------------
+# PYTHON ENVIRONMENTS AND CACHE
+# -------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# -------------------------------------
+# OPERATING SYSTEM
+# -------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------------
+# IDEs
+# -------------------------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

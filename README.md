@@ -6,17 +6,17 @@ This repository contains the analysis code associated with the paper [**XXXXXXXX
 
 ## Overview
 
-A machine learning pipeline for predicting in-hospital mortality using **external temporal validation**: models trained on 2022–2023 data (N=1,591) and evaluated on an independent 2024–2025 cohort (N=862, after removal of patients present in both periods). The study includes fairness analysis across demographic subgroups (sex, race/ethnicity, age group, education level, marital status, and municipality).
+A machine learning pipeline for predicting in-hospital mortality using **external temporal validation**: models trained on 2022–2023 data and evaluated on an independent 2024–2025 cohort. The unit of analysis is the **patient** (first admission only): from 2,672 raw records (1,729 from 2022–2023 and 943 from 2024–2025), 1,669 unique patients were retained after deduplication (removal of 1,003 re-admissions), yielding a training set of 1,077 patients and a test set of 592 patients with no patient overlap between periods. The study includes fairness analysis across demographic subgroups (sex, race/ethnicity, age group, education level, marital status, and municipality).
 
 ## Repository Structure
 
 ```
 .
-├── obito_final_EN_verified.ipynb  # Main notebook — full pipeline
+├── obito_EN_pac.ipynb             # Main notebook — full pipeline
 ├── requirements.txt               # Python dependencies
 ├── .gitignore                     # Files excluded from the repository
 ├── README.md                      # This file
-├── article_figures/               # Figures 1–4 and Tables 1–2 (main manuscript)
+├── pac_article_figures/           # Figures 1–4 and Tables 1–2 (main manuscript)
 │   ├── figure_1_roc_full.png
 │   ├── figure_2_shap_global_full.png
 │   ├── figure_3_shap_sensitive_full.png
@@ -25,9 +25,12 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 │   ├── table_1_full_test_performance.xlsx
 │   ├── table_2_boruta_test_performance.csv
 │   └── table_2_boruta_test_performance.xlsx
-└── supplementary/                 # Figures S1–S10 and Tables S1–S4
+└── pac_supplementary/             # Figures S1–S10 and Tables S1–S4
     ├── figure_S1_roc_boruta.png
     ├── figure_S2a_consistency_AUC.png
+    ├── figure_S2b_consistency_Sensitivity.png
+    ├── figure_S2c_consistency_Specificity.png
+    ├── figure_S2d_consistency_F1.png
     ├── figure_S3_shap_heatmap_boruta.png
     ├── figure_S4a_shap_beeswarm_sexo_comparative.png
     ├── figure_S4b_shap_dotplot_faixa_etaria.png
@@ -47,19 +50,25 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 
 ## Methods
 
+### Unit of Analysis
+Each patient is represented by their **first (earliest) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the first admission. This ensures independence between observations and converts the unit of analysis from admissions to patients.
+
+### Dataset Partitioning
+- **Training set:** 1,077 patients, first admission in 2022–2023 (mortality prevalence: 21.0%)
+- **Test set:** 592 patients, first admission in 2024–2025 (mortality prevalence: 22.5%)
+- **Patient overlap between sets:** 0 (no data leakage)
+
 ### Feature Selection
 - **Boruta** (Random Forest wrapper) → 10 confirmed laboratory features
 - Alternative pipeline using **all available clinical variables** (39 features) for comparison
 
 ### Models
-The top-4 classifiers by AUC in the benchmark (14 classifiers evaluated) were selected automatically and optimised via `RandomizedSearchCV`:
+29 classifiers were evaluated via temporal cross-validation (TimeSeriesSplit, k=5). The top-4 by AUC in the benchmark were selected automatically and optimised via `RandomizedSearchCV` (50 iterations):
 
-- Random Forest *(elected model — Boruta pipeline)*
-- Extra Trees
+- **CatBoost** *(elected model — Full pipeline, AUC=0.932)*
+- **Random Forest** *(elected model — Boruta pipeline, AUC=0.935)*
 - Gradient Boosting
-- XGBoost *(elected model — Full pipeline)*
-
-Hyperparameters optimized via `RandomizedSearchCV` (50 iterations, temporal 5-fold CV).
+- Extra Trees
 
 ### Performance Metrics
 - AUC-ROC
@@ -67,10 +76,14 @@ Hyperparameters optimized via `RandomizedSearchCV` (50 iterations, temporal 5-fo
 - F1-score
 - Harmonic mean of sensitivity/specificity (MH-Recall)
 - Brier Score
-- Decision Curve Analysis (DCA)
+- Decision Curve Analysis (DCA), AUC-DCA summarised over 5–50% threshold range
 
 ### Fairness Analysis
-Forest plots, calibration curves by subgroup, DCA by subgroup, and SHAP analysis per sensitive variable. Confidence intervals via stratified bootstrap (n=1,000 resamples). Subgroups with fewer than 5 events per class were excluded from bootstrap estimates.
+Forest plots, calibration curves by subgroup, DCA by subgroup, and SHAP analysis per sensitive variable. Confidence intervals via stratified bootstrap (n=1,000 resamples). Subgroups with fewer than 5 events in any class were excluded from bootstrap estimates.
+
+### SHAP Interpretability
+- **Full pipeline:** top-3 predictors — Last Urea (0.851), Last C-Reactive Protein (0.678), Last Leukocytes (0.372)
+- **Boruta pipeline:** top-3 predictors — Last Urea (0.097), Last C-Reactive Protein (0.072), Last Leukocytes (0.049)
 
 ## Reproducibility
 
@@ -108,7 +121,7 @@ ListaCIDs.xlsx
 ### 4. Run the notebook
 
 ```bash
-jupyter notebook obito_final_EN_verified.ipynb
+jupyter notebook obito_EN_pac.ipynb
 ```
 
 Execute cells sequentially. The flags `SKIP_BORUTA`, `SKIP_BENCHMARK`, `SKIP_OTIMIZACAO`, and `SKIP_FULL_TRAIN` can be set to `True` to load pre-trained models instead of re-running time-consuming steps.
@@ -138,8 +151,11 @@ The original data are restricted and cannot be made publicly available due to th
 
 | Library | Version |
 |---|---|
+| Python | 3.x |
 | scikit-learn | 1.8.0 |
 | xgboost | 3.2.0 |
+| lightgbm | 4.6.0 |
+| catboost | 1.2.10 |
 | shap | 0.51.0 |
 
 ## Citation

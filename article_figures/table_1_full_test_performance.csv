@@ -1,5 +1,0 @@
-﻿Model,AUC-CV (Train),AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall,TP,TN,FP,FN
-Gradient Boosting,0.92,0.934,0.663,0.956,0.897,0.723,0.783,116,657,30,59
-Random Forest,0.924,0.928,0.703,0.932,0.885,0.713,0.801,123,640,47,52
-XGBoost,0.926,0.925,0.709,0.937,0.891,0.725,0.807,124,644,43,51
-Extra Trees,0.906,0.905,0.697,0.911,0.868,0.682,0.79,122,626,61,53

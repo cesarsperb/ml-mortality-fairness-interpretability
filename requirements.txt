@@ -1,14 +1,14 @@
 # requirements.txt
 # Hospital Mortality Prediction Pipeline
 #
-# Versions recorded at the time of the original notebook execution
-# (cell import output):
+# Versions recorded at the time of notebook execution
+# (cell import output — Cell 3):
 #   shap==0.51.0 | scikit-learn==1.8.0 | xgboost==3.2.0
+#   lightgbm==4.6.0 | catboost==1.2.10
 #
 # To install: pip install -r requirements.txt
 
 boruta
-glob2
 matplotlib
 numpy
 pandas
@@ -18,6 +18,8 @@ scipy
 seaborn
 shap==0.51.0
 xgboost==3.2.0
+lightgbm==4.6.0
+catboost==1.2.10
 openpyxl
 ipykernel
 notebook

@@ -1,0 +1,35 @@
+﻿Column name,Type,Description,Pipeline,Justification
+tempo_ultima_internacao_internacao_atual,text,Days between discharge from the previous admission and the current admission date,Full only,Rejected by Boruta
+internacoes_ultimos_365_dias,categorical,Count of admissions in the last 365 days prior to the current admission date,Full only,Rejected by Boruta
+internacoes_ultimos_30_dias,categorical,Count of admissions in the last 30 days prior to the current admission date,Full only,Rejected by Boruta
+internacoes_ultimos_7_dias,categorical,Count of admissions in the last 7 days prior to the current admission date,Full only,Rejected by Boruta
+especialidade_internacao,text,Medical specialty of the admission,Full only,Rejected by Boruta
+idade_internacao,text,Patient age at admission (in years),Full only,Rejected by Boruta
+cid_primario_internacao,text,List of primary ICD codes from the AGHUX admission,Full only,Rejected by Boruta
+cid_secundario_internacao,text,List of secondary ICD codes from the AGHUX admission,Full only,Rejected by Boruta
+primeiro_albumina,text,First albumin test result during admission,Full only,Rejected by Boruta
+ultimo_albumina,text,Last albumin test result during admission,Full + Boruta,Selected by Boruta
+primeiro_c_reativa,text,First C-reactive protein test result during admission,Full + Boruta,Selected by Boruta
+ultimo_c_reativa,text,Last C-reactive protein test result during admission,Full + Boruta,Selected by Boruta
+primeiro_sodio,text,First sodium test result during admission,Full only,Rejected by Boruta
+ultimo_sodio,text,Last sodium test result during admission,Full + Boruta,Selected by Boruta
+primeiro_ureia,text,First urea test result during admission,Full + Boruta,Selected by Boruta
+ultimo_ureia,text,Last urea test result during admission,Full + Boruta,Selected by Boruta
+primeiro_hemoglobina,text,First hemoglobin test result during admission,Full only,Rejected by Boruta
+ultimo_hemoglobina,text,Last hemoglobin test result during admission,Full + Boruta,Selected by Boruta
+primeiro_creatinina,text,First creatinine test result during admission,Full only,Rejected by Boruta
+ultimo_creatinina,text,Last creatinine test result during admission,Full + Boruta,Selected by Boruta
+primeiro_leococitos_hemograma,text,First leukocyte (blood count) test result during admission,Full only,Rejected by Boruta
+ultimo_leococitos_hemograma,text,Last leukocyte (blood count) test result during admission,Full + Boruta,Selected by Boruta
+fc__anamnese_medica,categorical,Heart rate at medical admission assessment (categorical),Full only,Rejected by Boruta
+fr__anamnese_medica,categorical,Respiratory rate at medical admission assessment (categorical),Full only,Rejected by Boruta
+pa__anamnese_medica,categorical,Blood pressure at medical admission assessment (categorical),Full only,Rejected by Boruta
+t__anamnese_medica,categorical,Body temperature at medical admission assessment (categorical),Full only,Rejected by Boruta
+spo2__anamnese_medica,categorical,Oxygen saturation at medical admission assessment (categorical),Full only,Rejected by Boruta
+r__anamnese_medica,categorical,Consciousness level at medical admission assessment (categorical),Full only,Rejected by Boruta
+fc__anamnese_enfermagem,categorical,Heart rate at nursing admission assessment (categorical),Full only,Rejected by Boruta
+fr__anamnese_enfermagem,categorical,Respiratory rate at nursing admission assessment (categorical),Full only,Rejected by Boruta
+pa__anamnese_enfermagem,categorical,Blood pressure at nursing admission assessment (categorical),Full only,Rejected by Boruta
+t__anamnese_enfermagem,categorical,Body temperature at nursing admission assessment (categorical),Full only,Rejected by Boruta
+spo2__anamnese_enfermagem,categorical,Oxygen saturation at nursing admission assessment (categorical),Full only,Rejected by Boruta
+r__anamnese_enfermagem,categorical,Consciousness level at nursing admission assessment (categorical),Full only,Rejected by Boruta

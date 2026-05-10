@@ -6,17 +6,17 @@ This repository contains the analysis code associated with the paper [**XXXXXXXX
 
 ## Overview
 
-A machine learning pipeline for predicting in-hospital mortality using **external temporal validation**: models trained on 2022–2023 data and evaluated on an independent 2024–2025 cohort. The unit of analysis is the **patient** (first admission only): from 2,672 raw records (1,729 from 2022–2023 and 943 from 2024–2025), 1,669 unique patients were retained after deduplication (removal of 1,003 re-admissions), yielding a training set of 1,077 patients and a test set of 592 patients with no patient overlap between periods. The study includes fairness analysis across demographic subgroups (sex, race/ethnicity, age group, education level, marital status, and municipality).
+A machine learning pipeline for predicting in-hospital mortality using **external temporal validation**: models trained on 2022–2023 data and evaluated on an independent 2024–2025 cohort. The unit of analysis is the **patient** (last admission only): from 2,672 raw records (1,729 from 2022–2023 and 943 from 2024–2025), 1,669 unique patients were retained after deduplication (removal of 1,003 re-admissions), yielding a training set of 988 patients and a test set of 679 patients with no patient overlap between periods. The study includes fairness analysis across demographic subgroups (sex, race/ethnicity, age group, education level, marital status, and municipality).
 
 ## Repository Structure
 
 ```
 .
-├── obito_EN_pac.ipynb             # Main notebook — full pipeline
-├── requirements.txt               # Python dependencies
-├── .gitignore                     # Files excluded from the repository
-├── README.md                      # This file
-├── pac_article_figures/           # Figures 1–4 and Tables 1–2 (main manuscript)
+├── obito_EN_strategy_modified.ipynb   # Main notebook — full pipeline
+├── requirements.txt                   # Python dependencies
+├── .gitignore                         # Files excluded from the repository
+├── README.md                          # This file
+├── pac_article_figures/               # Figures 1–4 and Tables 1–2 (main manuscript)
 │   ├── figure_1_roc_full.png
 │   ├── figure_2_shap_global_full.png
 │   ├── figure_3_shap_sensitive_full.png
@@ -25,7 +25,7 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 │   ├── table_1_full_test_performance.xlsx
 │   ├── table_2_boruta_test_performance.csv
 │   └── table_2_boruta_test_performance.xlsx
-└── pac_supplementary/             # Figures S1–S10 and Tables S1–S4
+└── pac_supplementary/                 # Figures S1–S10 and Tables S1–S4
     ├── figure_S1_roc_boruta.png
     ├── figure_S2a_consistency_AUC.png
     ├── figure_S2b_consistency_Sensitivity.png
@@ -51,24 +51,30 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 ## Methods
 
 ### Unit of Analysis
-Each patient is represented by their **first (earliest) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the first admission. This ensures independence between observations and converts the unit of analysis from admissions to patients.
+Each patient is represented by their **last (most recent) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the last admission. This ensures independence between observations and converts the unit of analysis from admissions to patients. Two alternative strategies were also evaluated (first admission per patient and all admissions) and produced statistically equivalent results, with no discrepancies in any metric or subgroup based on non-overlapping 95% bootstrap confidence intervals.
 
 ### Dataset Partitioning
-- **Training set:** 1,077 patients, first admission in 2022–2023 (mortality prevalence: 21.0%)
-- **Test set:** 592 patients, first admission in 2024–2025 (mortality prevalence: 22.5%)
+- **Training set:** 988 patients, last admission in 2022–2023 (mortality prevalence: 29.4%)
+- **Test set:** 679 patients, last admission in 2024–2025 (mortality prevalence: 29.6%)
 - **Patient overlap between sets:** 0 (no data leakage)
 
 ### Feature Selection
 - **Boruta** (Random Forest wrapper) → 10 confirmed laboratory features
-- Alternative pipeline using **all available clinical variables** (39 features) for comparison
+- Alternative pipeline using **all available clinical variables** (35 features) for comparison
 
 ### Models
 29 classifiers were evaluated via temporal cross-validation (TimeSeriesSplit, k=5). The top-4 by AUC in the benchmark were selected automatically and optimised via `RandomizedSearchCV` (50 iterations):
 
-- **CatBoost** *(elected model — Full pipeline, AUC=0.932)*
-- **Random Forest** *(elected model — Boruta pipeline, AUC=0.935)*
-- Gradient Boosting
+- CatBoost
+- AdaBoost
+- Random Forest
 - Extra Trees
+
+### Model Selection Criterion
+The final model was selected by the **lowest mean aggregate rank** across three metrics computed per fold in temporal cross-validation (TimeSeriesSplit, k=5): AUC-ROC, Brier Score, and sensitivity (threshold 0.5). Equal weights were assigned to each metric. In case of ties, the model with the highest mean CV AUC-ROC was elected. The same criterion and the same cross-validation scheme (TimeSeriesSplit, k=5) were used both for hyperparameter optimisation (RandomizedSearchCV) and for final model election, ensuring no temporal leakage at any stage of the pipeline.
+
+- **Elected model — Full pipeline:** Random Forest (AUC = 0.925)
+- **Elected model — Boruta pipeline:** CatBoost (AUC = 0.920)
 
 ### Performance Metrics
 - AUC-ROC
@@ -82,8 +88,8 @@ Each patient is represented by their **first (earliest) admission** in the study
 Forest plots, calibration curves by subgroup, DCA by subgroup, and SHAP analysis per sensitive variable. Confidence intervals via stratified bootstrap (n=1,000 resamples). Subgroups with fewer than 5 events in any class were excluded from bootstrap estimates.
 
 ### SHAP Interpretability
-- **Full pipeline:** top-3 predictors — Last Urea (0.851), Last C-Reactive Protein (0.678), Last Leukocytes (0.372)
-- **Boruta pipeline:** top-3 predictors — Last Urea (0.097), Last C-Reactive Protein (0.072), Last Leukocytes (0.049)
+- **Full pipeline (Random Forest):** top-3 predictors — Last Urea (0.133), Last C-Reactive Protein (0.114), Last Albumin (0.055)
+- **Boruta pipeline (CatBoost):** top-3 predictors — Last Urea (0.824), Last C-Reactive Protein (0.648), Last Leukocytes (0.449)
 
 ## Reproducibility
 
@@ -121,7 +127,7 @@ ListaCIDs.xlsx
 ### 4. Run the notebook
 
 ```bash
-jupyter notebook obito_EN_pac.ipynb
+jupyter notebook obito_EN_strategy_modified.ipynb
 ```
 
 Execute cells sequentially. The flags `SKIP_BORUTA`, `SKIP_BENCHMARK`, `SKIP_OTIMIZACAO`, and `SKIP_FULL_TRAIN` can be set to `True` to load pre-trained models instead of re-running time-consuming steps.
@@ -132,7 +138,7 @@ The original data are restricted and cannot be made publicly available due to th
 
 **Contact:** [XXXXXXXXXXXXXXXXXXXXXXXXXXXX]
 
-## Boruta Pipeline — Selected Features
+## Boruta Pipeline — Selected Features (10 confirmed)
 
 | Variable | Description |
 |---|---|

@@ -1,0 +1,19 @@
+Pipeline,Subgroup,Group,Metric,Comparator,CatBoost (95% CI),Comparator (95% CI),Δ (Elected−Other)
+Boruta,Global,Global,Brier Score,AdaBoost,0.095 [0.082–0.110],0.180 [0.175–0.184],-0.085
+Boruta,Global,Global,Specificity,Extra Trees,0.941 [0.918–0.962],0.884 [0.851–0.912],0.057
+Boruta,Sex,Masculino,Brier Score,AdaBoost,0.093 [0.074–0.113],0.181 [0.175–0.188],-0.088
+Boruta,Sex,Feminino,Brier Score,AdaBoost,0.096 [0.079–0.114],0.178 [0.172–0.184],-0.082
+Boruta,Race/Color,População Branca,Brier Score,AdaBoost,0.099 [0.083–0.115],0.182 [0.177–0.188],-0.083
+Boruta,Race/Color,População Negra,Brier Score,AdaBoost,0.077 [0.050–0.106],0.168 [0.159–0.178],-0.091
+Boruta,Age Group,65-79,Brier Score,AdaBoost,0.132 [0.104–0.160],0.196 [0.188–0.204],-0.064
+Boruta,Age Group,>=80,Brier Score,AdaBoost,0.098 [0.060–0.137],0.187 [0.175–0.200],-0.09
+Boruta,Age Group,<50,Brier Score,AdaBoost,0.040 [0.022–0.061],0.147 [0.139–0.156],-0.108
+Boruta,Age Group,50-64,Brier Score,AdaBoost,0.085 [0.064–0.106],0.177 [0.169–0.186],-0.093
+Boruta,Education Level,Sem instrução,Brier Score,AdaBoost,0.105 [0.089–0.123],0.184 [0.178–0.190],-0.079
+Boruta,Education Level,Ensino Fundamental Completo,Brier Score,AdaBoost,0.082 [0.053–0.114],0.174 [0.161–0.186],-0.091
+Boruta,Education Level,Ensino Médio Completo,Brier Score,AdaBoost,0.071 [0.044–0.103],0.166 [0.154–0.178],-0.095
+Boruta,Education Level,Ensino Superior Completo,Brier Score,AdaBoost,0.020 [0.008–0.035],0.147 [0.127–0.167],-0.127
+Boruta,Marital Status,Com parceiro,Brier Score,AdaBoost,0.098 [0.075–0.124],0.182 [0.175–0.190],-0.084
+Boruta,Marital Status,Sem parceiro,Brier Score,AdaBoost,0.093 [0.079–0.110],0.178 [0.173–0.184],-0.085
+Boruta,Municipality,Pelotas,Brier Score,AdaBoost,0.091 [0.077–0.105],0.179 [0.174–0.184],-0.088
+Boruta,Municipality,Outros,Brier Score,AdaBoost,0.112 [0.074–0.154],0.181 [0.169–0.193],-0.069

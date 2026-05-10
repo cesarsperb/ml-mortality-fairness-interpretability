@@ -1,0 +1,28 @@
+Pipeline,Subgroup,Group,Metric,Comparator,Random Forest (95% CI),Comparator (95% CI),Δ (Elected−Other)
+Full,Global,Global,Specificity,CatBoost,0.933 [0.914–0.951],0.978 [0.967–0.988],-0.045
+Full,Global,Global,Specificity,Extra Trees,0.933 [0.914–0.951],0.971 [0.959–0.983],-0.038
+Full,Sex,Masculino,Specificity,CatBoost,0.943 [0.919–0.964],0.985 [0.970–0.997],-0.042
+Full,Sex,Masculino,Specificity,Extra Trees,0.943 [0.919–0.964],0.985 [0.970–0.997],-0.042
+Full,Sex,Feminino,Specificity,CatBoost,0.923 [0.895–0.949],0.972 [0.955–0.989],-0.048
+Full,Race/Color,População Branca,Specificity,CatBoost,0.930 [0.908–0.949],0.982 [0.971–0.993],-0.052
+Full,Race/Color,População Branca,Specificity,Extra Trees,0.930 [0.908–0.949],0.967 [0.951–0.980],-0.038
+Full,Age Group,65-79,Specificity,CatBoost,0.874 [0.832–0.916],0.975 [0.954–0.992],-0.101
+Full,Education Level,Sem instrução,Specificity,CatBoost,0.923 [0.898–0.947],0.979 [0.965–0.991],-0.056
+Full,Education Level,Sem instrução,Specificity,Extra Trees,0.923 [0.898–0.947],0.972 [0.956–0.986],-0.049
+Full,Marital Status,Sem parceiro,Specificity,CatBoost,0.936 [0.913–0.957],0.979 [0.965–0.990],-0.043
+Full,Municipality,Pelotas,Specificity,CatBoost,0.934 [0.915–0.953],0.979 [0.965–0.990],-0.045
+Full,Municipality,Pelotas,Specificity,Extra Trees,0.934 [0.915–0.953],0.972 [0.958–0.984],-0.039
+Boruta,Global,Global,Specificity,Extra Trees,0.967 [0.952–0.980],0.916 [0.894–0.934],0.051
+Boruta,Global,Global,Brier Score,Extra Trees,0.076 [0.065–0.086],0.102 [0.093–0.112],-0.026
+Boruta,Sex,Masculino,Specificity,Extra Trees,0.979 [0.961–0.994],0.922 [0.893–0.949],0.056
+Boruta,Sex,Masculino,Brier Score,Extra Trees,0.061 [0.048–0.075],0.096 [0.082–0.110],-0.034
+Boruta,Race/Color,População Branca,Specificity,Extra Trees,0.965 [0.951–0.980],0.918 [0.897–0.940],0.047
+Boruta,Race/Color,População Branca,Brier Score,Extra Trees,0.080 [0.069–0.091],0.105 [0.093–0.117],-0.025
+Boruta,Age Group,65-79,Specificity,Extra Trees,0.949 [0.920–0.979],0.853 [0.811–0.895],0.096
+Boruta,Education Level,Sem instrução,Specificity,Extra Trees,0.960 [0.942–0.979],0.907 [0.879–0.933],0.053
+Boruta,Education Level,Sem instrução,Brier Score,Extra Trees,0.080 [0.068–0.093],0.110 [0.096–0.123],-0.03
+Boruta,Marital Status,Com parceiro,Specificity,Extra Trees,0.965 [0.940–0.990],0.886 [0.842–0.926],0.079
+Boruta,Marital Status,Sem parceiro,Specificity,Extra Trees,0.967 [0.951–0.981],0.928 [0.903–0.948],0.039
+Boruta,Marital Status,Sem parceiro,Brier Score,Extra Trees,0.074 [0.063–0.086],0.100 [0.089–0.113],-0.026
+Boruta,Municipality,Pelotas,Specificity,Extra Trees,0.970 [0.957–0.983],0.912 [0.890–0.934],0.058
+Boruta,Municipality,Pelotas,Brier Score,Extra Trees,0.073 [0.063–0.084],0.102 [0.092–0.114],-0.029

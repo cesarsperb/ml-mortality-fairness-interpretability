@@ -1,0 +1,18 @@
+Variable,Group,N,N_deaths,AUC_DCA_5-50%
+Sex,Female,362,106,0.09045
+Sex,Male,317,95,0.09431
+Race/Color,White Population,552,169,0.0951
+Race/Color,Black Population,127,32,0.07986
+Age Group,50-64,208,64,0.10337
+Age Group,65-79,256,93,0.10541
+Age Group,<50,136,17,0.03786
+Age Group,>=80,79,27,0.11394
+Education Level,Elementary School Completed,97,31,0.11031
+Education Level,High School Completed,100,25,0.0852
+Education Level,Higher Education Completed,19,6,0.13976
+Education Level,Not informed,41,15,0.10862
+Education Level,No education,422,124,0.08604
+Marital Status,With partner,221,68,0.09542
+Marital Status,Without partner,458,133,0.09072
+Municipality,Others,131,37,0.08019
+Municipality,Pelotas,548,164,0.09513

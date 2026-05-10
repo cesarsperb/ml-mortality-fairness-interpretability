@@ -1,0 +1,5 @@
+﻿Model,Mean Rank CV,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall,TP,TN,FP,FN
+Random Forest,1.767,0.928,0.707,0.928,0.878,0.723,0.802,94,426,33,39
+LightGBM,2.5,0.92,0.624,0.956,0.882,0.703,0.755,83,439,20,50
+Extra Trees,2.733,0.91,0.692,0.913,0.863,0.694,0.787,92,419,40,41
+CatBoost,3.0,0.926,0.632,0.969,0.894,0.727,0.765,84,445,14,49

@@ -1,0 +1,7 @@
+Strategy,Pipeline,Elected,AUC-ROC,Sensitivity,Specificity,F1-Score,Brier Score
+Last admission (patient),Full,Random Forest,0.925 [0.904–0.944],0.742 [0.682–0.796],0.903 [0.877–0.929],0.753 [0.707–0.797],0.101 [0.089–0.114]
+Last admission (patient),Boruta,CatBoost,0.919 [0.896–0.942],0.701 [0.632–0.761],0.942 [0.921–0.962],0.761 [0.712–0.807],0.095 [0.082–0.109]
+First admission (patient),Full,Random Forest,0.928 [0.905–0.950],0.708 [0.639–0.782],0.928 [0.904–0.950],0.724 [0.664–0.778],0.088 [0.076–0.101]
+First admission (patient),Boruta,Random Forest,0.936 [0.914–0.956],0.677 [0.601–0.752],0.958 [0.939–0.976],0.746 [0.684–0.806],0.079 [0.068–0.092]
+All admissions,Full,Random Forest,0.932 [0.913–0.950],0.704 [0.634–0.771],0.933 [0.913–0.952],0.715 [0.663–0.763],0.083 [0.072–0.093]
+All admissions,Boruta,Random Forest,0.926 [0.901–0.948],0.629 [0.560–0.697],0.966 [0.952–0.980],0.714 [0.660–0.766],0.075 [0.066–0.085]

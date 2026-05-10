@@ -1,0 +1,44 @@
+Pipeline,Subgroup,Group,Metric,Comparator,Random Forest (95% CI),Comparator (95% CI),Δ (Elected−Other)
+Full,Global,Global,Brier Score,AdaBoost,0.101 [0.089–0.113],0.198 [0.194–0.201],-0.097
+Full,Global,Global,Sensitivity,Extra Trees,0.741 [0.681–0.801],0.511 [0.443–0.582],0.23
+Full,Global,Global,Specificity,Extra Trees,0.904 [0.879–0.929],0.979 [0.967–0.992],-0.075
+Full,Global,Global,Brier Score,Extra Trees,0.101 [0.089–0.113],0.126 [0.117–0.136],-0.025
+Full,Sex,Masculino,Brier Score,AdaBoost,0.098 [0.081–0.116],0.197 [0.192–0.202],-0.098
+Full,Sex,Masculino,Sensitivity,Extra Trees,0.790 [0.705–0.863],0.580 [0.474–0.684],0.21
+Full,Sex,Masculino,Specificity,Extra Trees,0.897 [0.856–0.937],0.973 [0.950–0.991],-0.076
+Full,Sex,Feminino,Brier Score,AdaBoost,0.103 [0.088–0.121],0.198 [0.194–0.203],-0.095
+Full,Sex,Feminino,Sensitivity,Extra Trees,0.699 [0.613–0.774],0.451 [0.358–0.547],0.247
+Full,Sex,Feminino,Specificity,Extra Trees,0.910 [0.871–0.945],0.985 [0.969–0.996],-0.074
+Full,Race/Color,População Branca,Brier Score,AdaBoost,0.105 [0.091–0.118],0.198 [0.195–0.202],-0.094
+Full,Race/Color,População Branca,Sensitivity,Extra Trees,0.733 [0.668–0.793],0.514 [0.438–0.586],0.219
+Full,Race/Color,População Branca,Specificity,Extra Trees,0.913 [0.885–0.940],0.979 [0.963–0.992],-0.066
+Full,Race/Color,População Negra,Brier Score,AdaBoost,0.088 [0.063–0.115],0.194 [0.187–0.201],-0.106
+Full,Race/Color,População Negra,Specificity,Extra Trees,0.864 [0.789–0.927],0.980 [0.947–1.000],-0.116
+Full,Age Group,65-79,Brier Score,AdaBoost,0.137 [0.114–0.160],0.209 [0.204–0.214],-0.072
+Full,Age Group,65-79,Sensitivity,Extra Trees,0.710 [0.613–0.806],0.505 [0.419–0.602],0.206
+Full,Age Group,65-79,Specificity,Extra Trees,0.829 [0.767–0.883],0.969 [0.939–0.994],-0.14
+Full,Age Group,>=80,Brier Score,AdaBoost,0.098 [0.067–0.135],0.203 [0.194–0.213],-0.105
+Full,Age Group,<50,Brier Score,AdaBoost,0.041 [0.027–0.055],0.176 [0.169–0.183],-0.135
+Full,Age Group,50-64,Brier Score,AdaBoost,0.098 [0.077–0.121],0.196 [0.190–0.201],-0.098
+Full,Age Group,50-64,Sensitivity,Extra Trees,0.798 [0.703–0.891],0.518 [0.406–0.641],0.279
+Full,Education Level,Sem instrução,Brier Score,AdaBoost,0.111 [0.094–0.128],0.201 [0.197–0.205],-0.09
+Full,Education Level,Sem instrução,Sensitivity,Extra Trees,0.718 [0.637–0.790],0.491 [0.403–0.581],0.227
+Full,Education Level,Sem instrução,Specificity,Extra Trees,0.889 [0.852–0.923],0.976 [0.960–0.993],-0.087
+Full,Education Level,Ensino Fundamental Completo,Brier Score,AdaBoost,0.090 [0.061–0.122],0.193 [0.185–0.202],-0.104
+Full,Education Level,Ensino Médio Completo,Brier Score,AdaBoost,0.072 [0.047–0.102],0.187 [0.178–0.196],-0.115
+Full,Education Level,Ensino Superior Completo,Brier Score,AdaBoost,0.038 [0.017–0.069],0.181 [0.165–0.197],-0.142
+Full,Education Level,Ensino Superior Completo,Sensitivity,Extra Trees,1.000 [1.000–1.000],0.501 [0.167–0.833],0.499
+Full,Education Level,Ensino Superior Completo,F1-Score,Extra Trees,1.000 [1.000–1.000],0.634 [0.279–0.909],0.366
+Full,Education Level,Ensino Superior Completo,Brier Score,Extra Trees,0.038 [0.017–0.069],0.102 [0.073–0.133],-0.064
+Full,Education Level,Não informado,Brier Score,AdaBoost,0.124 [0.073–0.179],0.205 [0.192–0.219],-0.081
+Full,Marital Status,Com parceiro,Brier Score,AdaBoost,0.103 [0.082–0.124],0.199 [0.193–0.205],-0.096
+Full,Marital Status,Com parceiro,Specificity,Extra Trees,0.883 [0.830–0.935],0.980 [0.954–1.000],-0.097
+Full,Marital Status,Sem parceiro,Brier Score,AdaBoost,0.100 [0.086–0.115],0.197 [0.193–0.201],-0.097
+Full,Marital Status,Sem parceiro,Sensitivity,Extra Trees,0.744 [0.669–0.812],0.481 [0.398–0.564],0.263
+Full,Marital Status,Sem parceiro,Specificity,Extra Trees,0.914 [0.886–0.942],0.978 [0.960–0.994],-0.064
+Full,Marital Status,Sem parceiro,F1-Score,Extra Trees,0.762 [0.707–0.816],0.628 [0.550–0.701],0.134
+Full,Municipality,Pelotas,Brier Score,AdaBoost,0.100 [0.087–0.112],0.198 [0.194–0.201],-0.098
+Full,Municipality,Pelotas,Sensitivity,Extra Trees,0.733 [0.665–0.799],0.518 [0.445–0.592],0.215
+Full,Municipality,Pelotas,Specificity,Extra Trees,0.906 [0.875–0.935],0.982 [0.969–0.992],-0.076
+Full,Municipality,Pelotas,Brier Score,Extra Trees,0.100 [0.087–0.112],0.127 [0.116–0.138],-0.028
+Full,Municipality,Outros,Brier Score,AdaBoost,0.108 [0.076–0.142],0.198 [0.190–0.206],-0.089

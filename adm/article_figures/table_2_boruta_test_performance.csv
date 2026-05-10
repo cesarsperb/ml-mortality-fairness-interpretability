@@ -1,0 +1,5 @@
+﻿,Mean Rank CV,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall
+Random Forest,2.067,0.926,0.629,0.967,0.898,0.714,0.762
+Extra Trees,2.333,0.905,0.743,0.916,0.881,0.716,0.82
+CatBoost,2.533,0.92,0.651,0.969,0.905,0.735,0.779
+Gradient Boosting,3.067,0.92,0.646,0.969,0.904,0.731,0.775

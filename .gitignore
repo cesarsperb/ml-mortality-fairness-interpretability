@@ -20,6 +20,12 @@ ListaCIDs.xlsx
 # (e.g. feature names, calibration values).
 # Not for public distribution.
 # -------------------------------------
+pac_last/modelos_full/
+pac_last/modelos_boruta/
+pac_first/modelos_full/
+pac_first/modelos_boruta/
+adm/modelos_full/
+adm/modelos_boruta/
 pac_modelos_boruta/
 pac_modelos_full/
 modelos_boruta/
@@ -44,15 +50,21 @@ catboost_info/
 # -------------------------------------
 missing_*.csv
 tabela_equidade*.csv
+tabela_discrepancias*.csv
 performance_subgrupo*.csv
 dca_resumo_subgrupos*.csv
+summary.json
+summary_global_metrics.csv
+summary_all_models.csv
 
 # -------------------------------------
 # GENERATED FIGURES AND TABLES
-# Reproducible from the notebook — optional to commit
+# Images are versioned intentionally.
+# Exclude only intermediate/internal outputs inside strategy folders.
 # -------------------------------------
-pac_article_figures/
-pac_supplementary/
+pac_last/missing/
+pac_first/missing/
+adm/missing/
 
 # -------------------------------------
 # PYTHON ENVIRONMENTS AND CACHE

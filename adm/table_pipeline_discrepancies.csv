@@ -1,0 +1,2 @@
+Variable,Subgroup,Metric,Full (95% CI),Boruta (95% CI),Δ (Full−Boruta)
+Age Group,65-79,Specificity,0.874 [0.832–0.912],0.950 [0.920–0.975],-0.076

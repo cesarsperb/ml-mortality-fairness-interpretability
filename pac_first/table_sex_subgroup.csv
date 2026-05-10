@@ -1,0 +1,5 @@
+Subgroup,Pipeline,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall,AUC-DCA (5–50%)
+Female,Full,0.914,0.655,0.915,0.859,0.668,0.762,0.057
+Male,Full,0.943,0.757,0.945,0.899,0.779,0.840,0.070
+Female,Boruta,0.921,0.595,0.950,0.873,0.673,0.733,0.061
+Male,Boruta,0.952,0.758,0.967,0.918,0.814,0.850,0.077

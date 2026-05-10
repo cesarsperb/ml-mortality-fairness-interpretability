@@ -12,38 +12,52 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 
 ```
 .
-├── obito_EN_strategy_modified.ipynb   # Main notebook — full pipeline
+├── obito_EN_strategy.ipynb            # Main notebook — full pipeline (pac_last strategy)
+├── obito_EN_comparison.ipynb          # Pipeline comparison across strategies (Full vs Boruta)
+├── subgroup_top4_evaluation.ipynb     # Subgroup evaluation — top-4 benchmark models
+├── cross_strategy_all_subgroups.csv   # Subgroup metrics across all three strategies
+├── cross_strategy_global_metrics.csv  # Global metrics across all three strategies
+├── cross_strategy_subgroup_comparison.csv  # Subgroup comparison summary
+├── cross_strategy_global_comparison.csv    # Global comparison summary
 ├── requirements.txt                   # Python dependencies
 ├── .gitignore                         # Files excluded from the repository
 ├── README.md                          # This file
-├── pac_article_figures/               # Figures 1–4 and Tables 1–2 (main manuscript)
-│   ├── figure_1_roc_full.png
-│   ├── figure_2_shap_global_full.png
-│   ├── figure_3_shap_sensitive_full.png
-│   ├── figure_4_dca_sex_full.png
-│   ├── table_1_full_test_performance.csv
-│   ├── table_1_full_test_performance.xlsx
-│   ├── table_2_boruta_test_performance.csv
-│   └── table_2_boruta_test_performance.xlsx
-└── pac_supplementary/                 # Figures S1–S10 and Tables S1–S4
-    ├── figure_S1_roc_boruta.png
-    ├── figure_S2a_consistency_AUC.png
-    ├── figure_S2b_consistency_Sensitivity.png
-    ├── figure_S2c_consistency_Specificity.png
-    ├── figure_S2d_consistency_F1.png
-    ├── figure_S3_shap_heatmap_boruta.png
-    ├── figure_S4a_shap_beeswarm_sexo_comparative.png
-    ├── figure_S4b_shap_dotplot_faixa_etaria.png
-    ├── figure_S5_dca_sexo_boruta.png
-    ├── figure_S6_dca_raca_cor_boruta.png
-    ├── figure_S7_dca_faixa_etaria_boruta.png
-    ├── figure_S8_dca_grau_instrucao_boruta.png
-    ├── figure_S9_dca_estado_civil_parceiro_boruta.png
-    ├── figure_S10_dca_municipio_pelotas_boruta.png
-    ├── table_S1_variables.csv
-    ├── table_S2_search_spaces.csv
-    ├── table_S3_benchmark_full.csv
-    └── table_S4_boruta_test_performance.csv
+├── pac_last/                          # Results — patient-level, last admission (main strategy)
+│   ├── article_figures/               # Figures 1–4 and Tables 1–2 (main manuscript)
+│   │   ├── figure_1_roc_full.png
+│   │   ├── figure_2_shap_global_full.png
+│   │   ├── figure_3_shap_sensitive_full.png
+│   │   ├── figure_4_dca_sex_full.png
+│   │   ├── table_1_full_test_performance.csv
+│   │   ├── table_1_full_test_performance.xlsx
+│   │   ├── table_2_boruta_test_performance.csv
+│   │   └── table_2_boruta_test_performance.xlsx
+│   └── supplementary/                 # Figures S1–S10 and Tables S1–S4
+│       ├── figure_S1_roc_boruta.png
+│       ├── figure_S2a_consistency_AUC.png
+│       ├── figure_S2b_consistency_Sensitivity.png
+│       ├── figure_S2c_consistency_Specificity.png
+│       ├── figure_S2d_consistency_F1.png
+│       ├── figure_S3_shap_heatmap_boruta.png
+│       ├── figure_S4a_shap_beeswarm_sexo_comparative.png
+│       ├── figure_S4b_shap_dotplot_faixa_etaria.png
+│       ├── figure_S5_dca_sexo_boruta.png
+│       ├── figure_S6_dca_raca_cor_boruta.png
+│       ├── figure_S7_dca_faixa_etaria_boruta.png
+│       ├── figure_S8_dca_grau_instrucao_boruta.png
+│       ├── figure_S9_dca_estado_civil_parceiro_boruta.png
+│       ├── figure_S10_dca_municipio_pelotas_boruta.png
+│       ├── table_S1_variables.csv
+│       ├── table_S2_search_spaces.csv
+│       ├── table_S3_benchmark_full.csv
+│       └── table_S4_boruta_test_performance.csv
+├── pac_first/                         # Results — patient-level, first admission (alternative strategy)
+│   ├── article_figures/
+│   └── supplementary/
+├── adm/                               # Results — all admissions, no deduplication (alternative strategy)
+│   ├── article_figures/
+│   └── supplementary/
+└── comparison/                        # Cross-strategy comparison figures and outputs
 ```
 
 > ⚠️ **Raw data files are not included** in this repository as they contain protected clinical information subject to Brazilian data protection law (LGPD — Lei nº 13.709/2018). See the [Data Access](#data-access) section below.
@@ -127,10 +141,10 @@ ListaCIDs.xlsx
 ### 4. Run the notebook
 
 ```bash
-jupyter notebook obito_EN_strategy_modified.ipynb
+jupyter notebook obito_EN_strategy.ipynb
 ```
 
-Execute cells sequentially. The flags `SKIP_BORUTA`, `SKIP_BENCHMARK`, `SKIP_OTIMIZACAO`, and `SKIP_FULL_TRAIN` can be set to `True` to load pre-trained models instead of re-running time-consuming steps.
+Execute cells sequentially. The flags `SKIP_BORUTA`, `SKIP_BENCHMARK`, `SKIP_OTIMIZACAO`, and `SKIP_FULL_TRAIN` can be set to `True` to load pre-trained models instead of re-running time-consuming steps. After running `obito_EN_strategy.ipynb` for all three strategies (`pac_last`, `pac_first`, `adm`), run `obito_EN_comparison.ipynb` for cross-strategy comparison and `subgroup_top4_evaluation.ipynb` for subgroup benchmark evaluation.
 
 ## Data Access
 

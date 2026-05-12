@@ -65,7 +65,7 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 ## Methods
 
 ### Unit of Analysis
-Each patient is represented by their **last (most recent) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the last admission. This ensures independence between observations and converts the unit of analysis from admissions to patients. Two alternative strategies were also evaluated (first admission per patient and all admissions) and produced statistically equivalent results, with no discrepancies in any metric or subgroup based on non-overlapping 95% bootstrap confidence intervals.
+Each patient is represented by their **last (most recent) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the last admission. This ensures independence between observations and converts the unit of analysis from admissions to patients. Two alternative strategies were also evaluated (first admission per patient and all admissions) and produced predominantly consistent results, with only 7 discrepancies identified across 510 combinations of pipeline, subgroup, and metric based on non-overlapping 95% bootstrap confidence intervals.
 
 ### Dataset Partitioning
 - **Training set:** 988 patients, last admission in 2022–2023 (mortality prevalence: 29.4%)
@@ -74,7 +74,7 @@ Each patient is represented by their **last (most recent) admission** in the stu
 
 ### Feature Selection
 - **Boruta** (Random Forest wrapper) → 10 confirmed laboratory features
-- Alternative pipeline using **all available clinical variables** (35 features) for comparison
+- Alternative pipeline using **all available clinical variables** (33 features) for comparison
 
 ### Models
 29 classifiers were evaluated via temporal cross-validation (TimeSeriesSplit, k=5). The top-4 by AUC in the benchmark were selected automatically and optimised via `RandomizedSearchCV` (50 iterations):
@@ -87,8 +87,8 @@ Each patient is represented by their **last (most recent) admission** in the stu
 ### Model Selection Criterion
 The final model was selected by the **lowest mean aggregate rank** across three metrics computed per fold in temporal cross-validation (TimeSeriesSplit, k=5): AUC-ROC, Brier Score, and sensitivity (threshold 0.5). Equal weights were assigned to each metric. In case of ties, the model with the highest mean CV AUC-ROC was elected. The same criterion and the same cross-validation scheme (TimeSeriesSplit, k=5) were used both for hyperparameter optimisation (RandomizedSearchCV) and for final model election, ensuring no temporal leakage at any stage of the pipeline.
 
-- **Elected model — Full pipeline:** Random Forest (AUC = 0.925)
-- **Elected model — Boruta pipeline:** CatBoost (AUC = 0.920)
+- **Elected model — Full pipeline:** Random Forest (AUC = 0.920)
+- **Elected model — Boruta pipeline:** Extra Trees (AUC = 0.905)
 
 ### Performance Metrics
 - AUC-ROC
@@ -102,8 +102,8 @@ The final model was selected by the **lowest mean aggregate rank** across three 
 Forest plots, calibration curves by subgroup, DCA by subgroup, and SHAP analysis per sensitive variable. Confidence intervals via stratified bootstrap (n=1,000 resamples). Subgroups with fewer than 5 events in any class were excluded from bootstrap estimates.
 
 ### SHAP Interpretability
-- **Full pipeline (Random Forest):** top-3 predictors — Last Urea (0.133), Last C-Reactive Protein (0.114), Last Albumin (0.055)
-- **Boruta pipeline (CatBoost):** top-3 predictors — Last Urea (0.824), Last C-Reactive Protein (0.648), Last Leukocytes (0.449)
+- **Full pipeline (Random Forest):** top-3 predictors — Last C-Reactive Protein (0.080), Last Urea (0.076), Last Leukocytes (0.045)
+- **Boruta pipeline (Extra Trees):** top-3 predictors — Last Urea (0.124), Last C-Reactive Protein (0.118), Last Albumin (0.041)
 
 ## Reproducibility
 

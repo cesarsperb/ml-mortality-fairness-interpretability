@@ -1,18 +1,18 @@
 Variable,Group,N,N_deaths,AUC_DCA_5-50%
-Sex,Female,362,106,0.04016
-Sex,Male,317,95,0.04268
-Race/Color,White Population,552,169,0.04512
-Race/Color,Black Population,127,32,0.02668
-Age Group,50-64,208,64,0.04601
-Age Group,65-79,256,93,0.0668
-Age Group,<50,136,17,0.00494
-Age Group,>=80,79,27,0.05934
-Education Level,Elementary School Completed,97,31,0.05441
-Education Level,High School Completed,100,25,0.0285
-Education Level,Higher Education Completed,19,6,0.06025
-Education Level,Not informed,41,15,0.06841
-Education Level,No education,422,124,0.03945
-Marital Status,With partner,221,68,0.04546
-Marital Status,Without partner,458,133,0.03947
-Municipality,Others,131,37,0.03652
-Municipality,Pelotas,548,164,0.04254
+Sex,Female,362,106,0.0395
+Sex,Male,317,95,0.04192
+Race/Color,White Population,552,169,0.04425
+Race/Color,Black Population,127,32,0.02663
+Age Group,50-64,208,64,0.0453
+Age Group,65-79,256,93,0.06591
+Age Group,<50,136,17,0.00478
+Age Group,>=80,79,27,0.05822
+Education Level,Elementary School Completed,97,31,0.05285
+Education Level,High School Completed,100,25,0.02801
+Education Level,Higher Education Completed,19,6,0.06038
+Education Level,Not informed,41,15,0.06764
+Education Level,No education,422,124,0.03872
+Marital Status,With partner,221,68,0.04396
+Marital Status,Without partner,458,133,0.03909
+Municipality,Others,131,37,0.03608
+Municipality,Pelotas,548,164,0.04174

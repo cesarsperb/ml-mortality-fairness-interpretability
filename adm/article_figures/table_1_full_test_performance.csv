@@ -1,5 +1,5 @@
-﻿Model,Mean Rank CV,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall,TP,TN,FP,FN
-Random Forest,1.567,0.932,0.703,0.933,0.886,0.715,0.802,123,641,46,52
-Gradient Boosting,2.4,0.932,0.674,0.956,0.899,0.731,0.791,118,657,30,57
-CatBoost,2.5,0.926,0.611,0.978,0.904,0.721,0.752,107,672,15,68
-Extra Trees,3.533,0.923,0.6,0.971,0.896,0.7,0.742,105,667,20,70
+﻿Model,Mean Rank CV,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall,Brier Score,TP,TN,FP,FN
+Random Forest,1.833,0.931,0.731,0.923,0.884,0.719,0.816,0.084,128,634,53,47
+Gradient Boosting,2.533,0.929,0.611,0.961,0.89,0.693,0.747,0.077,107,660,27,68
+CatBoost,2.667,0.927,0.629,0.967,0.898,0.714,0.762,0.076,110,664,23,65
+Extra Trees,2.967,0.909,0.72,0.9,0.863,0.681,0.8,0.103,126,618,69,49

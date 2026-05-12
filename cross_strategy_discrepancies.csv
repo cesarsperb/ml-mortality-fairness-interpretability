@@ -1,0 +1,8 @@
+Pipeline,Variable,Subgroup,Metric,Last admission (patient) (95% CI),All admissions (95% CI),Δ,First admission (patient) (95% CI)
+Full,Race/Color,População Branca,Brier Score,0.112 [0.101–0.124],0.087 [0.076–0.100],0.025,
+Full,Global,Global,Brier Score,0.111 [0.101–0.121],0.083 [0.074–0.095],0.027,
+Boruta,Global,Global,Specificity,0.881 [0.851–0.908],,-0.078,0.959 [0.941–0.976]
+Boruta,Global,Global,Brier Score,0.115 [0.103–0.127],,0.036,0.079 [0.068–0.092]
+Boruta,Global,Global,Sensitivity,0.763 [0.706–0.821],0.630 [0.560–0.703],0.133,
+Boruta,Global,Global,Specificity,0.881 [0.851–0.908],0.967 [0.952–0.980],-0.086,
+Boruta,Global,Global,Brier Score,0.115 [0.103–0.127],0.075 [0.066–0.087],0.04,

@@ -1,2 +1,3 @@
 Variable,Subgroup,Metric,Full (95% CI),Boruta (95% CI),Δ (Full−Boruta)
-Age Group,65-79,Specificity,0.874 [0.832–0.912],0.950 [0.920–0.975],-0.076
+Race/Color,População Branca,Specificity,0.920 [0.897–0.940],0.965 [0.949–0.980],-0.045
+Age Group,65-79,Specificity,0.858 [0.811–0.903],0.950 [0.920–0.975],-0.092

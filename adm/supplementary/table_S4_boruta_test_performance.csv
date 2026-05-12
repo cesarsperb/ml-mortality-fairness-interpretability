@@ -1,5 +1,5 @@
-﻿,CV_AUC (train),AUC,Sensitivity,Specificity,Accuracy,F1,MH-Recall
-Random Forest,0.924,0.926,0.629,0.967,0.898,0.714,0.762
-CatBoost,0.919,0.92,0.651,0.969,0.905,0.735,0.779
-Gradient Boosting,0.917,0.92,0.646,0.969,0.904,0.731,0.775
-Extra Trees,0.921,0.905,0.743,0.916,0.881,0.716,0.82
+﻿,CV_AUC (train),AUC,Sensitivity,Specificity,Accuracy,F1,MH-Recall,Brier
+Random Forest,0.924,0.926,0.629,0.967,0.898,0.714,0.762,0.076
+CatBoost,0.919,0.92,0.651,0.969,0.905,0.735,0.779,0.075
+Gradient Boosting,0.917,0.92,0.646,0.969,0.904,0.731,0.775,0.075
+Extra Trees,0.921,0.905,0.743,0.916,0.881,0.716,0.82,0.102

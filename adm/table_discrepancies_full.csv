@@ -1,0 +1,10 @@
+Pipeline,Subgroup,Group,Metric,Comparator,Random Forest (95% CI),Comparator (95% CI),Δ (Elected−Other)
+Full,Global,Global,Specificity,CatBoost,0.923 [0.902–0.942],0.967 [0.952–0.978],-0.044
+Full,Global,Global,Specificity,Gradient Boosting,0.923 [0.902–0.942],0.961 [0.946–0.974],-0.038
+Full,Sex,Male,Specificity,CatBoost,0.932 [0.904–0.955],0.979 [0.964–0.994],-0.048
+Full,Race/Color,White Population,Specificity,CatBoost,0.920 [0.897–0.940],0.965 [0.949–0.980],-0.045
+Full,Age Group,65-79,Specificity,CatBoost,0.858 [0.811–0.903],0.954 [0.928–0.979],-0.096
+Full,Education Level,No Education,Specificity,CatBoost,0.912 [0.882–0.937],0.966 [0.949–0.981],-0.053
+Full,Education Level,No Education,Specificity,Gradient Boosting,0.912 [0.882–0.937],0.967 [0.949–0.984],-0.055
+Full,Marital Status,Without Partner,Specificity,CatBoost,0.925 [0.901–0.946],0.969 [0.953–0.984],-0.044
+Full,Municipality,Pelotas,Specificity,CatBoost,0.922 [0.899–0.943],0.969 [0.955–0.981],-0.047

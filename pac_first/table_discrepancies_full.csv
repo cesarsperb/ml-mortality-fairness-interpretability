@@ -1,0 +1,2 @@
+Pipeline,Subgroup,Group,Metric,Comparator,LightGBM (95% CI),Comparator (95% CI),Δ (Elected−Other)
+Full,Education Level,Higher Education Completed,Brier Score,Extra Trees,0.015 [0.002–0.030],0.060 [0.031–0.092],-0.044

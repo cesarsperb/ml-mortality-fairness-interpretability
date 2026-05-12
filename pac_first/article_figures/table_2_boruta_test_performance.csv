@@ -1,5 +1,5 @@
-﻿,Mean Rank CV,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall
-Random Forest,2.1,0.936,0.677,0.959,0.895,0.744,0.793
-Extra Trees,2.267,0.921,0.752,0.913,0.877,0.733,0.825
-CatBoost,2.4,0.932,0.669,0.954,0.89,0.733,0.787
-LightGBM,3.233,0.924,0.602,0.967,0.885,0.702,0.742
+﻿,Mean Rank CV,AUC-ROC,Sensitivity,Specificity,Accuracy,F1-Score,M.H. Recall,Brier Score
+Random Forest,2.1,0.936,0.677,0.959,0.895,0.744,0.793,0.08
+Extra Trees,2.267,0.921,0.752,0.913,0.877,0.733,0.825,0.093
+CatBoost,2.4,0.932,0.669,0.954,0.89,0.733,0.787,0.08
+LightGBM,3.233,0.924,0.602,0.967,0.885,0.702,0.742,0.087

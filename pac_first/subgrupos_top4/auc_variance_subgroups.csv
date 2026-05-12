@@ -1,28 +1,28 @@
 Strategy,Pipeline,Model,Variable,AUC_std,AUC_min,AUC_max,AUC_range
-pac_first,Full,CatBoost,Sex,0.0134,0.917,0.936,0.019
-pac_first,Full,CatBoost,Race/Color,0.0339,0.919,0.967,0.048
-pac_first,Full,CatBoost,Age Group,0.0426,0.868,0.956,0.088
-pac_first,Full,CatBoost,Education Level,0.0349,0.912,1.0,0.088
-pac_first,Full,CatBoost,Marital Status,0.0283,0.913,0.953,0.04
-pac_first,Full,CatBoost,Municipality,0.0,0.926,0.926,0.0
-pac_first,Full,Extra Trees,Sex,0.0269,0.891,0.929,0.038
-pac_first,Full,Extra Trees,Race/Color,0.0382,0.903,0.957,0.054
-pac_first,Full,Extra Trees,Age Group,0.0484,0.854,0.963,0.109
-pac_first,Full,Extra Trees,Education Level,0.0412,0.896,1.0,0.104
-pac_first,Full,Extra Trees,Marital Status,0.0099,0.906,0.92,0.014
-pac_first,Full,Extra Trees,Municipality,0.0099,0.907,0.921,0.014
-pac_first,Full,Random Forest,Sex,0.0205,0.914,0.943,0.029
-pac_first,Full,Random Forest,Race/Color,0.0389,0.921,0.976,0.055
-pac_first,Full,Random Forest,Age Group,0.0402,0.876,0.97,0.094
-pac_first,Full,Random Forest,Education Level,0.0366,0.902,1.0,0.098
-pac_first,Full,Random Forest,Marital Status,0.0141,0.922,0.942,0.02
-pac_first,Full,Random Forest,Municipality,0.0028,0.925,0.929,0.004
-pac_first,Full,LightGBM,Sex,0.0071,0.916,0.926,0.01
-pac_first,Full,LightGBM,Race/Color,0.041,0.913,0.971,0.058
-pac_first,Full,LightGBM,Age Group,0.036,0.87,0.954,0.084
-pac_first,Full,LightGBM,Education Level,0.0428,0.897,1.0,0.103
-pac_first,Full,LightGBM,Marital Status,0.0191,0.911,0.938,0.027
-pac_first,Full,LightGBM,Municipality,0.0014,0.919,0.921,0.002
+pac_first,Full,CatBoost,Sex,0.0035,0.919,0.924,0.005
+pac_first,Full,CatBoost,Race/Color,0.0311,0.915,0.959,0.044
+pac_first,Full,CatBoost,Age Group,0.0446,0.866,0.96,0.094
+pac_first,Full,CatBoost,Education Level,0.0416,0.899,1.0,0.101
+pac_first,Full,CatBoost,Marital Status,0.0262,0.909,0.946,0.037
+pac_first,Full,CatBoost,Municipality,0.0035,0.917,0.922,0.005
+pac_first,Full,Extra Trees,Sex,0.0269,0.893,0.931,0.038
+pac_first,Full,Extra Trees,Race/Color,0.0403,0.904,0.961,0.057
+pac_first,Full,Extra Trees,Age Group,0.0451,0.855,0.957,0.102
+pac_first,Full,Extra Trees,Education Level,0.0413,0.901,1.0,0.099
+pac_first,Full,Extra Trees,Marital Status,0.0127,0.906,0.924,0.018
+pac_first,Full,Extra Trees,Municipality,0.0092,0.908,0.921,0.013
+pac_first,Full,Random Forest,Sex,0.017,0.915,0.939,0.024
+pac_first,Full,Random Forest,Race/Color,0.0389,0.92,0.975,0.055
+pac_first,Full,Random Forest,Age Group,0.0458,0.871,0.98,0.109
+pac_first,Full,Random Forest,Education Level,0.0342,0.912,1.0,0.088
+pac_first,Full,Random Forest,Marital Status,0.0191,0.919,0.946,0.027
+pac_first,Full,Random Forest,Municipality,0.0049,0.921,0.928,0.007
+pac_first,Full,LightGBM,Sex,0.0021,0.916,0.919,0.003
+pac_first,Full,LightGBM,Race/Color,0.0318,0.91,0.955,0.045
+pac_first,Full,LightGBM,Age Group,0.037,0.863,0.947,0.084
+pac_first,Full,LightGBM,Education Level,0.0466,0.888,1.0,0.112
+pac_first,Full,LightGBM,Marital Status,0.0255,0.904,0.94,0.036
+pac_first,Full,LightGBM,Municipality,0.0028,0.913,0.917,0.004
 pac_first,Boruta,CatBoost,Sex,0.012,0.924,0.941,0.017
 pac_first,Boruta,CatBoost,Race/Color,0.0368,0.925,0.977,0.052
 pac_first,Boruta,CatBoost,Age Group,0.0281,0.89,0.957,0.067

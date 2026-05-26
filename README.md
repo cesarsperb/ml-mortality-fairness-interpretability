@@ -6,7 +6,7 @@ This repository contains the analysis code associated with the paper [**XXXXXXXX
 
 ## Overview
 
-A machine learning pipeline for predicting in-hospital mortality using **external temporal validation**: models trained on 2022–2023 data and evaluated on an independent 2024–2025 cohort. The unit of analysis is the **patient** (last admission only): from 2,672 raw records (1,729 from 2022–2023 and 943 from 2024–2025), 1,669 unique patients were retained after deduplication (removal of 1,003 re-admissions), yielding a training set of 988 patients and a test set of 679 patients with no patient overlap between periods. The study includes fairness analysis across demographic subgroups (sex, race/ethnicity, age group, education level, marital status, and municipality).
+A machine learning pipeline for predicting in-hospital mortality using **external temporal validation**: models trained on 2022–2023 data and evaluated on an independent 2024–2025 cohort. The unit of analysis is the **patient** (last admission only): from 2,672 raw records (1,729 from 2022–2023 and 943 from 2024–2025), 1,669 unique patients were retained after deduplication (removal of 1,003 re-admissions), yielding a training set of 988 patients and a test set of 679 patients with no patient overlap between periods. The study includes fairness analysis across demographic subgroups (sex, race/color, age group, education level, marital status, and municipality).
 
 ## Repository Structure
 
@@ -65,7 +65,7 @@ A machine learning pipeline for predicting in-hospital mortality using **externa
 ## Methods
 
 ### Unit of Analysis
-Each patient is represented by their **last (most recent) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the last admission. This ensures independence between observations and converts the unit of analysis from admissions to patients. Two alternative strategies were also evaluated (first admission per patient and all admissions) and produced predominantly consistent results, with only 7 discrepancies identified across 510 combinations of pipeline, subgroup, and metric based on non-overlapping 95% bootstrap confidence intervals.
+Each patient is represented by their **last (most recent) admission** in the study period. Records were sorted chronologically and deduplicated by patient ID (`prontuario`), retaining only the last admission. This ensures independence between observations and converts the unit of analysis from admissions to patients. Two alternative strategies were also evaluated (first admission per patient and all admissions) and presented similar results in the stratified bootstrap analysis, with few differences between pipelines, subgroups, and evaluated metrics.
 
 ### Dataset Partitioning
 - **Training set:** 988 patients, last admission in 2022–2023 (mortality prevalence: 29.4%)

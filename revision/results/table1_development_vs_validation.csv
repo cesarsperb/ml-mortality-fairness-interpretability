@@ -1,0 +1,169 @@
+Variable,Level,Development,Validation,SMD,p
+In-hospital death,,312 (31.6%),204 (30.0%),0.033,0.540
+Time since last hospitalization,median [IQR],22.0 [2.3–114.0]; missing 57%,53.0 [12.0–230.0]; missing 52%,-0.404,<0.001
+Hospitalizations (last 365d),median [IQR],0.0 [0.0–1.0]; missing 0%,0.0 [0.0–1.0]; missing 0%,-0.121,0.002
+Hospitalizations (last 30d),median [IQR],0.0 [0.0–0.0]; missing 0%,0.0 [0.0–0.0]; missing 0%,0.041,0.174
+Hospitalizations (last 7d),median [IQR],0.0 [0.0–0.0]; missing 0%,0.0 [0.0–0.0]; missing 0%,-0.037,0.456
+First albumin,median [IQR],3.2 [2.7–3.8]; missing 26%,3.1 [2.6–3.6]; missing 32%,0.127,0.078
+Last albumin,median [IQR],3.1 [2.5–3.7]; missing 26%,3.1 [2.5–3.6]; missing 32%,0.092,0.295
+First C-Reactive Protein,median [IQR],50.1 [11.1–106.7]; missing 22%,55.9 [14.6–133.4]; missing 16%,-0.115,0.080
+Last C-Reactive Protein,median [IQR],46.5 [10.3–116.7]; missing 22%,41.2 [9.6–117.3]; missing 16%,0.068,0.388
+First sodium,median [IQR],138.0 [135.0–140.0]; missing 11%,139.0 [136.0–141.0]; missing 9%,0.018,<0.001
+Last sodium,median [IQR],138.0 [135.0–141.0]; missing 11%,139.0 [136.0–141.0]; missing 9%,0.031,0.002
+First urea,median [IQR],39.0 [26.0–58.0]; missing 11%,40.0 [27.0–59.0]; missing 9%,0.02,0.907
+Last urea,median [IQR],40.0 [29.0–68.8]; missing 11%,41.0 [29.0–72.5]; missing 9%,0.015,0.918
+First hemoglobin,median [IQR],10.7 [8.9–12.3]; missing 10%,10.8 [9.1–12.4]; missing 8%,-0.063,0.255
+Last hemoglobin,median [IQR],10.6 [8.9–12.3]; missing 10%,10.4 [8.9–12.3]; missing 8%,-0.009,0.973
+First creatinine,median [IQR],0.9 [0.7–1.2]; missing 31%,0.9 [0.6–1.1]; missing 8%,0.086,0.574
+Last creatinine,median [IQR],0.8 [0.6–1.2]; missing 31%,0.8 [0.6–1.2]; missing 8%,0.089,0.948
+First leukocytes,median [IQR],9210.0 [6710.0–13180.0]; missing 10%,9080.0 [6595.0–12832.5]; missing 8%,-0.019,0.556
+Last leukocytes,median [IQR],8950.0 [6370.0–13030.0]; missing 10%,8915.0 [6152.5–13975.0]; missing 8%,0.008,0.838
+Length of stay,median [IQR],14.0 [8.0–26.2]; missing 0%,13.0 [7.0–24.0]; missing 0%,0.074,0.032
+Sex,Feminino,531 (53.7%),362 (53.3%),0.009,0.902
+,Masculino,457 (46.3%),317 (46.7%),-0.009,
+Race/Color,Outros,2 (0.2%),0 (0.0%),0.064,0.502
+,População Branca,801 (81.1%),552 (81.3%),-0.006,
+,População Negra,185 (18.7%),127 (18.7%),0.001,
+Age Group,50-64,270 (27.3%),208 (30.6%),-0.073,0.039
+,65-79,348 (35.2%),256 (37.7%),-0.052,
+,<50,257 (26.0%),136 (20.0%),0.142,
+,>=80,113 (11.4%),79 (11.6%),-0.006,
+Education Level,Ensino Fundamental Completo,127 (12.9%),97 (14.3%),-0.042,0.696
+,Ensino Médio Completo,159 (16.1%),100 (14.7%),0.038,
+,Ensino Superior Completo,35 (3.5%),19 (2.8%),0.042,
+,Não informado,52 (5.3%),41 (6.0%),-0.034,
+,Sem instrução,615 (62.2%),422 (62.2%),0.002,
+Marital Status,Com parceiro,310 (31.4%),221 (32.5%),-0.025,0.652
+,Sem parceiro,678 (68.6%),458 (67.5%),0.025,
+Municipality,Outros,188 (19.0%),131 (19.3%),-0.007,0.943
+,Pelotas,800 (81.0%),548 (80.7%),0.007,
+Specialty (Admission),CANCEROLOGIA CIRÚRGICA,7 (0.7%),3 (0.4%),0.035,<0.001
+,CANCEROLOGIA CLÍNICA,122 (12.3%),59 (8.7%),0.119,
+,CIRURGIA DE CABEÇA E PESCOÇO,2 (0.2%),3 (0.4%),-0.042,
+,CIRURGIA DO APARELHO DIGESTIVO,1 (0.1%),1 (0.1%),-0.013,
+,CIRURGIA E TRAUMATOLOGIA BUCO MAXILO FACIAIS,1 (0.1%),0 (0.0%),0.045,
+,CIRURGIA GERAL,5 (0.5%),12 (1.8%),-0.119,
+,CIRURGIA PLÁSTICA,1 (0.1%),0 (0.0%),0.045,
+,CIRURGIA TORÁCICA,1 (0.1%),2 (0.3%),-0.044,
+,CLÍNICA ENDOCRINO,21 (2.1%),8 (1.2%),0.074,
+,CLÍNICA GERAL,100 (10.1%),16 (2.4%),0.325,
+,CLÍNICA MÉDICA,124 (12.6%),0 (0.0%),0.536,
+,CLÍNICA MÉDICA 1,21 (2.1%),47 (6.9%),-0.232,
+,CLÍNICA MÉDICA 2,25 (2.5%),59 (8.7%),-0.27,
+,CLÍNICA MÉDICA 3,0 (0.0%),53 (7.8%),-0.411,
+,CLÍNICA MÉDICA 4,0 (0.0%),85 (12.5%),-0.535,
+,CLÍNICA MÉDICA 5,0 (0.0%),15 (2.2%),-0.213,
+,COLOPROCTOLOGIA,3 (0.3%),1 (0.1%),0.033,
+,ENDOCRINOLOGIA E METABOLOGIA,86 (8.7%),0 (0.0%),0.437,
+,GASTROENTEROLOGIA,168 (17.0%),101 (14.9%),0.058,
+,GINECOLOGIA,1 (0.1%),3 (0.4%),-0.065,
+,HEMATOLOGIA E HEMOTERAPIA,19 (1.9%),15 (2.2%),-0.02,
+,INFECTOLOGIA,38 (3.8%),40 (5.9%),-0.095,
+,INFECTOLOGIA HOSPITAL-DIA,2 (0.2%),7 (1.0%),-0.106,
+,MASTOLOGIA,2 (0.2%),1 (0.1%),0.013,
+,MEDICINA DE FAMÍLIA E COMUNIDADE,70 (7.1%),48 (7.1%),0.001,
+,MEDICINA INTENSIVA,5 (0.5%),7 (1.0%),-0.06,
+,OBSTETRÍCIA,4 (0.4%),2 (0.3%),0.019,
+,PEDIATRIA,1 (0.1%),0 (0.0%),0.045,
+,PNEUMOLOGIA,155 (15.7%),85 (12.5%),0.091,
+,UROLOGIA,3 (0.3%),6 (0.9%),-0.076,
+Heart Rate (Medical Anamnesis),ARRITMIA,8 (0.8%),6 (0.9%),-0.008,0.342
+,BRADICARDIA,54 (5.5%),38 (5.6%),-0.006,
+,Missing,315 (31.9%),249 (36.7%),-0.101,
+,NORMOCARDICO,423 (42.8%),270 (39.8%),0.062,
+,TAQUICARDIA,188 (19.0%),116 (17.1%),0.051,
+Respiratory Rate (Medical Anamnesis),BRADIPNEIA,1 (0.1%),1 (0.1%),-0.013,<0.001
+,EUPNEIA,563 (57.0%),320 (47.1%),0.198,
+,Missing,289 (29.3%),268 (39.5%),-0.216,
+,TAQUIPNEIA,135 (13.7%),90 (13.3%),0.012,
+Blood Pressure (Medical Anamnesis),HIPERTENSAO ARTERIAL (HA),212 (21.5%),150 (22.1%),-0.015,0.018
+,HIPOTENSAO,69 (7.0%),50 (7.4%),-0.015,
+,Missing,382 (38.7%),305 (44.9%),-0.127,
+,NORMOTENSAO,283 (28.6%),146 (21.5%),0.165,
+,PRE-HIPERTENSAO,42 (4.3%),28 (4.1%),0.006,
+Temperature (Medical Anamnesis),FEBRE,47 (4.8%),41 (6.0%),-0.057,0.446
+,FEBRE ALTA,5 (0.5%),2 (0.3%),0.034,
+,HIPOTERMIA,1 (0.1%),3 (0.4%),-0.065,
+,Missing,457 (46.3%),309 (45.5%),0.015,
+,NORMOTERMIA,478 (48.4%),324 (47.7%),0.013,
+SpO2 (Medical Anamnesis),HIPOXEMIA,133 (13.5%),98 (14.4%),-0.028,0.600
+,Missing,471 (47.7%),307 (45.2%),0.049,
+,NORMOXEMIA,384 (38.9%),274 (40.4%),-0.03,
+Consciousness Level (Medical Anamnesis),COMATOSO,2 (0.2%),0 (0.0%),0.064,0.443
+,DESORIENTADO,69 (7.0%),50 (7.4%),-0.015,
+,LUCIDO E ORIENTADO,780 (78.9%),512 (75.4%),0.084,
+,Missing,85 (8.6%),79 (11.6%),-0.101,
+,OBNUBILADO,2 (0.2%),2 (0.3%),-0.019,
+,REBAIXAMENTO DO NIVEL DE CONSCIENCIA (RNC),19 (1.9%),15 (2.2%),-0.02,
+,SONOLENTO,30 (3.0%),21 (3.1%),-0.003,
+,TORPOROSO,1 (0.1%),0 (0.0%),0.045,
+Heart Rate (Nursing Anamnesis),ARRITMIA,1 (0.1%),1 (0.1%),-0.013,0.185
+,BRADICARDIA,12 (1.2%),12 (1.8%),-0.046,
+,Missing,733 (74.2%),490 (72.2%),0.046,
+,NORMOCARDICO,169 (17.1%),105 (15.5%),0.044,
+,TAQUICARDIA,73 (7.4%),71 (10.5%),-0.108,
+Respiratory Rate (Nursing Anamnesis),BRADIPNEIA,0 (0.0%),1 (0.1%),-0.054,0.032
+,EUPNEIA,489 (49.5%),295 (43.4%),0.121,
+,Missing,476 (48.2%),358 (52.7%),-0.091,
+,TAQUIPNEIA,23 (2.3%),25 (3.7%),-0.079,
+Blood Pressure (Nursing Anamnesis),HIPERTENSAO ARTERIAL (HA),70 (7.1%),68 (10.0%),-0.105,0.046
+,HIPOTENSAO,38 (3.8%),34 (5.0%),-0.056,
+,Missing,738 (74.7%),489 (72.0%),0.061,
+,NORMOTENSAO,123 (12.4%),68 (10.0%),0.077,
+,PRE-HIPERTENSAO,19 (1.9%),20 (2.9%),-0.066,
+Temperature (Nursing Anamnesis),FEBRE,29 (2.9%),18 (2.7%),0.017,0.327
+,FEBRE ALTA,1 (0.1%),4 (0.6%),-0.083,
+,HIPERTERMIA,0 (0.0%),1 (0.1%),-0.054,
+,HIPOTERMIA,4 (0.4%),5 (0.7%),-0.044,
+,Missing,740 (74.9%),499 (73.5%),0.032,
+,NORMOTERMIA,214 (21.7%),152 (22.4%),-0.018,
+SpO2 (Nursing Anamnesis),HIPOXEMIA,70 (7.1%),55 (8.1%),-0.038,0.394
+,Missing,724 (73.3%),477 (70.3%),0.067,
+,NORMOXEMIA,194 (19.6%),147 (21.6%),-0.05,
+Consciousness Level (Nursing Anamnesis),COMATOSO,2 (0.2%),3 (0.4%),-0.042,0.103
+,DESORIENTADO,62 (6.3%),45 (6.6%),-0.014,
+,LUCIDO E ORIENTADO,850 (86.0%),562 (82.8%),0.09,
+,Missing,43 (4.4%),38 (5.6%),-0.057,
+,REBAIXAMENTO DO NIVEL DE CONSCIENCIA (RNC),7 (0.7%),5 (0.7%),-0.003,
+,SONOLENTO,16 (1.6%),24 (3.5%),-0.121,
+,TORPOROSO,8 (0.8%),2 (0.3%),0.07,
+capitulo_cid_primario,Aparelho Circulatorio,60 (6.1%),44 (6.5%),-0.017,0.335
+,Aparelho Digestivo,151 (15.3%),84 (12.4%),0.084,
+,Aparelho Respiratorio,148 (15.0%),102 (15.0%),-0.001,
+,Causas Externas,1 (0.1%),0 (0.0%),0.045,
+,Endocrinas e Metabolicas,23 (2.3%),16 (2.4%),-0.002,
+,Fatores que Influenciam a Saude,2 (0.2%),1 (0.1%),0.013,
+,Geniturinario,54 (5.5%),41 (6.0%),-0.025,
+,Gravidez e Parto,3 (0.3%),3 (0.4%),-0.023,
+,Infecciosas e Parasitarias,72 (7.3%),74 (10.9%),-0.126,
+,Lesoes e Envenenamentos,4 (0.4%),2 (0.3%),0.019,
+,Malformacoes Congenitas,2 (0.2%),0 (0.0%),0.064,
+,Nao classificado,0 (0.0%),1 (0.1%),-0.054,
+,Neoplasias,228 (23.1%),171 (25.2%),-0.049,
+,Neoplasias / Sangue,178 (18.0%),95 (14.0%),0.11,
+,Olho / Ouvido,6 (0.6%),1 (0.1%),0.075,
+,Osteomuscular,10 (1.0%),6 (0.9%),0.013,
+,Pele e Subcutaneo,13 (1.3%),11 (1.6%),-0.025,
+,Sinais e Sintomas Inespecificos,22 (2.2%),15 (2.2%),0.001,
+,Sistema Nervoso,9 (0.9%),10 (1.5%),-0.052,
+,Transtornos Mentais,2 (0.2%),2 (0.3%),-0.019,
+capitulo_cid_secundario,Aparelho Circulatorio,25 (2.5%),12 (1.8%),0.053,0.278
+,Aparelho Digestivo,42 (4.3%),23 (3.4%),0.045,
+,Aparelho Respiratorio,46 (4.7%),32 (4.7%),-0.003,
+,Causas Externas,5 (0.5%),1 (0.1%),0.063,
+,Endocrinas e Metabolicas,13 (1.3%),9 (1.3%),-0.001,
+,Fatores que Influenciam a Saude,1 (0.1%),1 (0.1%),-0.013,
+,Geniturinario,28 (2.8%),15 (2.2%),0.04,
+,Gravidez e Parto,0 (0.0%),1 (0.1%),-0.054,
+,Infecciosas e Parasitarias,23 (2.3%),8 (1.2%),0.088,
+,Lesoes e Envenenamentos,1 (0.1%),1 (0.1%),-0.013,
+,Malformacoes Congenitas,1 (0.1%),0 (0.0%),0.045,
+,Neoplasias,59 (6.0%),39 (5.7%),0.01,
+,Neoplasias / Sangue,29 (2.9%),18 (2.7%),0.017,
+,Olho / Ouvido,0 (0.0%),1 (0.1%),-0.054,
+,Osteomuscular,3 (0.3%),2 (0.3%),0.002,
+,Pele e Subcutaneo,10 (1.0%),2 (0.3%),0.089,
+,Sem CID secundario,655 (66.3%),492 (72.5%),-0.134,
+,Sinais e Sintomas Inespecificos,35 (3.5%),21 (3.1%),0.025,
+,Sistema Nervoso,6 (0.6%),1 (0.1%),0.075,
+,Transtornos Mentais,6 (0.6%),0 (0.0%),0.111,

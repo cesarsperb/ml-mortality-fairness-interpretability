@@ -1,25 +1,16 @@
-# requirements.txt
-# Hospital Mortality Prediction Pipeline
-#
-# Versions recorded at the time of notebook execution
-# (cell import output — Cell 3):
-#   shap==0.51.0 | scikit-learn==1.8.0 | xgboost==3.2.0
-#   lightgbm==4.6.0 | catboost==1.2.10
-#
-# To install: pip install -r requirements.txt
-
-boruta
-matplotlib
-numpy
-pandas
-requests
+# Pinned versions used for the corrected analysis (JECP revision, November 2026)
+# Python 3.13.9. These are the versions that produced the corrected results reported in the revised manuscript.
+pandas==3.1.1
+numpy==2.3.5
 scikit-learn==1.8.0
-scipy
-seaborn
-shap==0.51.0
 xgboost==3.2.0
 lightgbm==4.6.0
 catboost==1.2.10
-openpyxl
-ipykernel
-notebook
+shap==0.51.0
+statsmodels==0.14.6
+Boruta==0.4.3
+scipy==1.16.3
+matplotlib==3.10.7
+seaborn==0.13.2
+openpyxl==3.1.5
+requests==2.32.4

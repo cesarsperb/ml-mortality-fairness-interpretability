@@ -1,0 +1,65 @@
+model,attribute,subgroup,n,deaths,threshold,delta_NB,CI,sNB_model,excludes0
+Full (CatBoost),sexo,Male,317,98,0.05,0.009,"[-0.004, 0.019]",0.913,False
+Full (CatBoost),sexo,Male,317,98,0.1,0.036,"[0.016, 0.049]",0.867,True
+Full (CatBoost),sexo,Male,317,98,0.2,0.106,"[0.077, 0.127]",0.783,True
+Full (CatBoost),sexo,Male,317,98,0.3,0.21,"[0.164, 0.230]",0.72,True
+Full (CatBoost),sexo,Female,362,106,0.05,0.013,"[0.005, 0.020]",0.918,True
+Full (CatBoost),sexo,Female,362,106,0.1,0.033,"[0.018, 0.049]",0.845,True
+Full (CatBoost),sexo,Female,362,106,0.2,0.102,"[0.076, 0.128]",0.745,True
+Full (CatBoost),sexo,Female,362,106,0.3,0.189,"[0.143, 0.212]",0.646,True
+Full (CatBoost),faixa_etaria,65-79,256,94,0.05,0.001,"[-0.014, 0.013]",0.912,False
+Full (CatBoost),faixa_etaria,65-79,256,94,0.1,0.013,"[-0.010, 0.032]",0.844,False
+Full (CatBoost),faixa_etaria,65-79,256,94,0.2,0.06,"[0.026, 0.091]",0.731,True
+Full (CatBoost),faixa_etaria,65-79,256,94,0.3,0.134,"[0.081, 0.177]",0.628,True
+Full (CatBoost),faixa_etaria,>=80,79,27,0.05,0.001,"[-0.028, 0.018]",0.903,False
+Full (CatBoost),faixa_etaria,>=80,79,27,0.1,0.018,"[-0.025, 0.051]",0.84,False
+Full (CatBoost),faixa_etaria,>=80,79,27,0.2,0.098,"[0.047, 0.142]",0.806,True
+Full (CatBoost),faixa_etaria,>=80,79,27,0.3,0.206,"[0.125, 0.253]",0.778,True
+Full (CatBoost),faixa_etaria,<50,136,19,0.05,0.034,"[0.030, 0.038]",0.92,True
+Full (CatBoost),faixa_etaria,<50,136,19,0.1,0.08,"[0.066, 0.087]",0.889,True
+Full (CatBoost),faixa_etaria,<50,136,19,0.2,0.112,"[0.057, 0.165]",0.803,True
+Full (CatBoost),faixa_etaria,<50,136,19,0.3,0.098,"[0.044, 0.155]",0.699,True
+Full (CatBoost),faixa_etaria,50-64,208,64,0.05,0.014,"[0.003, 0.021]",0.926,True
+Full (CatBoost),faixa_etaria,50-64,208,64,0.1,0.037,"[0.018, 0.053]",0.87,True
+Full (CatBoost),faixa_etaria,50-64,208,64,0.2,0.106,"[0.076, 0.136]",0.781,True
+Full (CatBoost),faixa_etaria,50-64,208,64,0.3,0.209,"[0.150, 0.229]",0.714,True
+Full (CatBoost),raca_cor,White Population,552,171,0.05,0.009,"[-0.001, 0.016]",0.911,False
+Full (CatBoost),raca_cor,White Population,552,171,0.1,0.03,"[0.015, 0.042]",0.848,True
+Full (CatBoost),raca_cor,White Population,552,171,0.2,0.101,"[0.081, 0.120]",0.768,True
+Full (CatBoost),raca_cor,White Population,552,171,0.3,0.2,"[0.167, 0.217]",0.692,True
+Full (CatBoost),raca_cor,Black Population,127,33,0.05,0.023,"[0.019, 0.027]",0.938,True
+Full (CatBoost),raca_cor,Black Population,127,33,0.1,0.055,"[0.045, 0.065]",0.896,True
+Full (CatBoost),raca_cor,Black Population,127,33,0.2,0.118,"[0.081, 0.146]",0.742,True
+Full (CatBoost),raca_cor,Black Population,127,33,0.3,0.163,"[0.088, 0.224]",0.628,True
+Boruta (CatBoost),sexo,Male,317,98,0.05,0.012,"[0.001, 0.019]",0.921,True
+Boruta (CatBoost),sexo,Male,317,98,0.1,0.032,"[0.014, 0.046]",0.856,True
+Boruta (CatBoost),sexo,Male,317,98,0.2,0.095,"[0.066, 0.118]",0.747,True
+Boruta (CatBoost),sexo,Male,317,98,0.3,0.203,"[0.155, 0.225]",0.698,True
+Boruta (CatBoost),sexo,Female,362,106,0.05,0.014,"[0.005, 0.021]",0.921,True
+Boruta (CatBoost),sexo,Female,362,106,0.1,0.03,"[0.013, 0.046]",0.834,True
+Boruta (CatBoost),sexo,Female,362,106,0.2,0.099,"[0.075, 0.124]",0.733,True
+Boruta (CatBoost),sexo,Female,362,106,0.3,0.185,"[0.138, 0.208]",0.632,True
+Boruta (CatBoost),faixa_etaria,65-79,256,94,0.05,0.005,"[-0.008, 0.014]",0.922,False
+Boruta (CatBoost),faixa_etaria,65-79,256,94,0.1,0.01,"[-0.013, 0.030]",0.837,False
+Boruta (CatBoost),faixa_etaria,65-79,256,94,0.2,0.061,"[0.028, 0.090]",0.734,True
+Boruta (CatBoost),faixa_etaria,65-79,256,94,0.3,0.133,"[0.080, 0.179]",0.623,True
+Boruta (CatBoost),faixa_etaria,>=80,79,27,0.05,0.005,"[-0.025, 0.022]",0.912,False
+Boruta (CatBoost),faixa_etaria,>=80,79,27,0.1,0.034,"[0.000, 0.056]",0.885,False
+Boruta (CatBoost),faixa_etaria,>=80,79,27,0.2,0.092,"[0.038, 0.136]",0.787,True
+Boruta (CatBoost),faixa_etaria,>=80,79,27,0.3,0.181,"[0.089, 0.239]",0.704,True
+Boruta (CatBoost),faixa_etaria,<50,136,19,0.05,0.026,"[0.007, 0.037]",0.861,True
+Boruta (CatBoost),faixa_etaria,<50,136,19,0.1,0.067,"[0.038, 0.086]",0.795,True
+Boruta (CatBoost),faixa_etaria,<50,136,19,0.2,0.097,"[0.044, 0.154]",0.697,True
+Boruta (CatBoost),faixa_etaria,<50,136,19,0.3,0.101,"[0.049, 0.159]",0.722,True
+Boruta (CatBoost),faixa_etaria,50-64,208,64,0.05,0.018,"[0.015, 0.022]",0.941,True
+Boruta (CatBoost),faixa_etaria,50-64,208,64,0.1,0.032,"[0.013, 0.049]",0.854,True
+Boruta (CatBoost),faixa_etaria,50-64,208,64,0.2,0.094,"[0.061, 0.123]",0.742,True
+Boruta (CatBoost),faixa_etaria,50-64,208,64,0.3,0.201,"[0.140, 0.225]",0.69,True
+Boruta (CatBoost),raca_cor,White Population,552,171,0.05,0.011,"[0.003, 0.017]",0.918,True
+Boruta (CatBoost),raca_cor,White Population,552,171,0.1,0.025,"[0.010, 0.037]",0.833,True
+Boruta (CatBoost),raca_cor,White Population,552,171,0.2,0.088,"[0.067, 0.107]",0.727,True
+Boruta (CatBoost),raca_cor,White Population,552,171,0.3,0.192,"[0.157, 0.210]",0.663,True
+Boruta (CatBoost),raca_cor,Black Population,127,33,0.05,0.023,"[0.019, 0.027]",0.938,True
+Boruta (CatBoost),raca_cor,Black Population,127,33,0.1,0.058,"[0.048, 0.067]",0.906,True
+Boruta (CatBoost),raca_cor,Black Population,127,33,0.2,0.136,"[0.106, 0.157]",0.811,True
+Boruta (CatBoost),raca_cor,Black Population,127,33,0.3,0.173,"[0.099, 0.232]",0.667,True

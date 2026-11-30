@@ -1,0 +1,419 @@
+{
+"feature_labels": {
+"tempo_ultima_internacao_internacao_atual": "Time since last hospitalization",
+"primeiro_albumina": "First albumin",
+"ultimo_albumina": "Last albumin",
+"ultimo_sodio": "Last sodium",
+"primeiro_sodio": "First sodium",
+"primeiro_ureia": "First urea",
+"ultimo_ureia": "Last urea",
+"ultimo_hemoglobina": "Last hemoglobin",
+"primeiro_hemoglobina": "First hemoglobin",
+"ultimo_creatinina": "Last creatinine",
+"primeiro_creatinina": "First creatinine",
+"primeiro_c_reativa": "First C-Reactive Protein",
+"ultimo_c_reativa": "Last C-Reactive Protein",
+"primeiro_leococitos_hemograma": "First leukocytes",
+"ultimo_leococitos_hemograma": "Last leukocytes",
+"primeiro_leucocitos_hemograma": "First leukocytes",
+"ultimo_leucocitos_hemograma": "Last leukocytes",
+"unidades_que_passou": "Units visited",
+"diagnostico_principal_alta": "Primary diagnosis at discharge",
+"internacoes_ultimos_365_dias": "Hospitalizations (last 365d)",
+"internacoes_ultimos_30_dias": "Hospitalizations (last 30d)",
+"internacoes_ultimos_7_dias": "Hospitalizations (last 7d)",
+"tempo_permanencia": "Length of stay",
+"cid_primario_internacao": "Primary CID (Admission)",
+"cid_secundario_internacao": "Secondary CID (Admission)",
+"especialidade_internacao": "Specialty (Admission)",
+"transferencias_durante_a_internacao": "Transfers during hospitalization",
+"fc__anamnese_medica": "Heart Rate (Medical Anamnesis)",
+"fr__anamnese_medica": "Respiratory Rate (Medical Anamnesis)",
+"pa__anamnese_medica": "Blood Pressure (Medical Anamnesis)",
+"t__anamnese_medica": "Temperature (Medical Anamnesis)",
+"spo2__anamnese_medica": "SpO2 (Medical Anamnesis)",
+"r__anamnese_medica": "Consciousness Level (Medical Anamnesis)",
+"fc__anamnese_enfermagem": "Heart Rate (Nursing Anamnesis)",
+"fr__anamnese_enfermagem": "Respiratory Rate (Nursing Anamnesis)",
+"pa__anamnese_enfermagem": "Blood Pressure (Nursing Anamnesis)",
+"t__anamnese_enfermagem": "Temperature (Nursing Anamnesis)",
+"spo2__anamnese_enfermagem": "SpO2 (Nursing Anamnesis)",
+"r__anamnese_enfermagem": "Consciousness Level (Nursing Anamnesis)",
+"fc__anamnese_enfermagem_taquicardia": "Tachycardia",
+"fc__anamnese_medica_normocardico": "Normocardic",
+"sexo": "Sex",
+"raca_cor": "Race/Color",
+"faixa_etaria": "Age Group",
+"grau_instrucao": "Education Level",
+"estado_civil_parceiro": "Marital Status",
+"municipio_pelotas": "Municipality"
+},
+"_sufixos_pt_en": {
+"lucido e orientado": "Alert and Oriented",
+"desorientado": "Disoriented",
+"obnubilado": "Obtunded",
+"torporoso": "Stuporous",
+"comatoso": "Comatose",
+"sonolento": "Drowsy",
+"rebaixamento do nivel de consciencia (rnc)": "Altered Consciousness",
+"hipotensao": "Hypotension",
+"normotensao": "Normotension",
+"hipertensao arterial (ha)": "Hypertension",
+"pre-hipertensao": "Pre-Hypertension",
+"normocardico": "Normocardic",
+"taquicardia": "Tachycardia",
+"bradicardia": "Bradycardia",
+"arritmia": "Arrhythmia",
+"eupneia": "Eupnea",
+"taquipneia": "Tachypnea",
+"bradipneia": "Bradypnea",
+"normotermia": "Normothermia",
+"febre": "Fever",
+"febre alta": "High Fever",
+"hipotermia": "Hypothermia",
+"normoxemia": "Normoxemia",
+"hipoxemia": "Hypoxemia",
+"cancerologia clínica": "Clinical Oncology",
+"cancerologia cirúrgica": "Surgical Oncology",
+"cirurgia de cabeça e pescoço": "Head and Neck Surgery",
+"cirurgia e traumatologia buco maxilo faciais": "Oral and Maxillofacial Surgery",
+"cirurgia geral": "General Surgery",
+"cirurgia torácica": "Thoracic Surgery",
+"clínica endocrino": "Endocrine Clinic",
+"clínica geral": "General Medicine",
+"clínica médica": "Internal Medicine",
+"clínica médica 1": "Internal Medicine 1",
+"clínica médica 2": "Internal Medicine 2",
+"coloproctologia": "Coloproctology",
+"endocrinologia e metabologia": "Endocrinology",
+"gastroenterologia": "Gastroenterology",
+"hematologia e hemoterapia": "Hematology",
+"infectologia": "Infectology",
+"infectologia covid": "Infectology (COVID)",
+"infectologia hospital-dia": "Infectology (Day Hospital)",
+"mastologia": "Mastology",
+"medicina de família e comunidade": "Family Medicine",
+"medicina intensiva": "Intensive Care",
+"obstetrícia": "Obstetrics",
+"pediatria": "Pediatrics",
+"pneumologia": "Pulmonology",
+"urologia": "Urology"
+},
+"group_labels_translation": {
+"Feminino": "Female",
+"Masculino": "Male",
+"População Branca": "White Population",
+"População Negra": "Black Population",
+"Ensino Fundamental Completo": "Elementary School Completed",
+"Ensino Médio Completo": "High School Completed",
+"Ensino Superior Completo": "Higher Education Completed",
+"Não informado": "Not Informed",
+"Sem instrução": "No Education",
+"Com parceiro": "With Partner",
+"Sem parceiro": "Without Partner",
+"Outros": "Others",
+"Pelotas": "Pelotas"
+},
+"_valores_categoricos_pt_en": {
+"aparelho digestivo": "Digestive System",
+"aparelho respiratorio": "Respiratory System",
+"aparelho circulatorio": "Circulatory System",
+"neoplasias": "Neoplasms",
+"neoplasias / sangue": "Neoplasms / Blood",
+"infecciosas e parasitarias": "Infectious and Parasitic",
+"endocrinas e metabolicas": "Endocrine and Metabolic",
+"sistema nervoso": "Nervous System",
+"geniturinario": "Genitourinary",
+"osteomuscular": "Musculoskeletal",
+"lesoes e envenenamentos": "Injuries and Poisoning",
+"sinais e sintomas inespecificos": "Signs and Symptoms",
+"fatores que influenciam a saude": "Factors Influencing Health",
+"transtornos mentais": "Mental Disorders",
+"causas externas": "External Causes",
+"pele e subcutaneo": "Skin and Subcutaneous",
+"nao classificado": "Not Classified",
+"codigos especiais": "Special Codes",
+"olho / ouvido": "Eye / Ear",
+"periodo perinatal": "Perinatal Period",
+"gravidez e parto": "Pregnancy and Childbirth",
+"malformacoes congenitas": "Congenital Malformations",
+"sem cid secundario": "No Secondary ICD",
+"lucido e orientado": "Alert and Oriented",
+"rebaixamento leve": "Mild Impairment",
+"rebaixamento moderado": "Moderate Impairment",
+"rebaixamento grave": "Severe Impairment",
+"inconsciente": "Unconscious",
+"normotermia": "Normothermia",
+"hipotermia": "Hypothermia",
+"febre": "Fever",
+"hiperpirexia": "Hyperpyrexia",
+"subfebril": "Low-grade Fever",
+"eupneia": "Eupnea",
+"taquipneia": "Tachypnea",
+"bradipneia": "Bradypnea",
+"apneia": "Apnea",
+"dispneia": "Dyspnea",
+"normocardico": "Normocardic",
+"taquicardia": "Tachycardia",
+"bradicardia": "Bradycardia",
+"normal": "Normal",
+"alterado": "Altered",
+"ausente": "Absent",
+"normotensao": "Normotension",
+"hipertensao": "Hypertension",
+"hipotensao": "Hypotension",
+"nao avaliado": "Not Assessed",
+"nao informado": "Not Informed",
+"sem informacao": "No Information",
+"cancerologia clínica": "Clinical Oncology",
+"cancerologia cirúrgica": "Surgical Oncology",
+"cancerologia clinica": "Clinical Oncology",
+"cancerologia cirurgica": "Surgical Oncology",
+"desorientado": "Disoriented",
+"rebaixamento do nivel de consciencia (rnc)": "Altered Level of Consciousness",
+"obnubilado": "Obtunded",
+"torporoso": "Stuporous",
+"comatoso": "Comatose",
+"outros": "Others",
+"sim": "Yes",
+"nao": "No"
+},
+"base_col_labels": {
+"tempo_permanencia": [
+"Length of Stay",
+"Tempo de Permanência"
+],
+"tempo_ultima_internacao_internacao_atual": [
+"Time Since Last Hospitalization",
+"Tempo desde a Última Internação"
+],
+"internacoes_ultimos_365_dias": [
+"Hospitalizations (365d)",
+"Internações (365 dias)"
+],
+"internacoes_ultimos_30_dias": [
+"Hospitalizations (30d)",
+"Internações (30 dias)"
+],
+"internacoes_ultimos_7_dias": [
+"Hospitalizations (7d)",
+"Internações (7 dias)"
+],
+"primeiro_albumina": [
+"First Albumin",
+"Primeira Albumina"
+],
+"ultimo_albumina": [
+"Last Albumin",
+"Última Albumina"
+],
+"primeiro_sodio": [
+"First Sodium",
+"Primeiro Sódio"
+],
+"ultimo_sodio": [
+"Last Sodium",
+"Último Sódio"
+],
+"primeiro_ureia": [
+"First Urea",
+"Primeira Ureia"
+],
+"ultimo_ureia": [
+"Last Urea",
+"Última Ureia"
+],
+"primeiro_hemoglobina": [
+"First Hemoglobin",
+"Primeira Hemoglobina"
+],
+"ultimo_hemoglobina": [
+"Last Hemoglobin",
+"Última Hemoglobina"
+],
+"primeiro_leococitos_hemograma": [
+"First Leukocytes",
+"Primeiros Leucócitos"
+],
+"ultimo_leococitos_hemograma": [
+"Last Leukocytes",
+"Últimos Leucócitos"
+],
+"primeiro_leucocitos_hemograma": [
+"First Leukocytes",
+"Primeiros Leucócitos"
+],
+"ultimo_leucocitos_hemograma": [
+"Last Leukocytes",
+"Últimos Leucócitos"
+],
+"primeiro_creatinina": [
+"First Creatinine",
+"Primeira Creatinina"
+],
+"ultimo_creatinina": [
+"Last Creatinine",
+"Última Creatinina"
+],
+"primeiro_c_reativa": [
+"First C-Reactive Protein",
+"Primeira PCR"
+],
+"ultimo_c_reativa": [
+"Last C-Reactive Protein",
+"Última PCR"
+],
+"lto_lto_id": [
+"Hospitalization ID",
+"ID da Internação"
+],
+"unidade_internacao": [
+"Admission Unit",
+"Unidade de Internação"
+],
+"especialidade_internacao": [
+"Admission Specialty",
+"Especialidade da Internação"
+],
+"capitulo_cid_primario": [
+"Primary ICD Chapter",
+"Capítulo CID Primário"
+],
+"capitulo_cid_secundario": [
+"Secondary ICD Chapter",
+"Capítulo CID Secundário"
+],
+"diagnostico_principal_alta": [
+"Primary Diagnosis (Discharge)",
+"Diagnóstico Principal (Alta)"
+],
+"diagnostico_secundario_alta": [
+"Secondary Diagnosis (Discharge)",
+"Diagnóstico Secundário (Alta)"
+],
+"transferencias_durante_a_internacao": [
+"Transfers During Hospitalization",
+"Transferências Durante a Internação"
+],
+"fc__anamnese_medica": [
+"Heart Rate (Medical)",
+"FC (Anamnese Médica)"
+],
+"fr__anamnese_medica": [
+"Respiratory Rate (Medical)",
+"FR (Anamnese Médica)"
+],
+"pa__anamnese_medica": [
+"Blood Pressure (Medical)",
+"PA (Anamnese Médica)"
+],
+"t__anamnese_medica": [
+"Temperature (Medical)",
+"Temperatura (Anamnese Médica)"
+],
+"spo2__anamnese_medica": [
+"SpO2 (Medical)",
+"SpO2 (Anamnese Médica)"
+],
+"r__anamnese_medica": [
+"Consciousness (Medical)",
+"Consciência (Anamnese Médica)"
+],
+"fc__anamnese_enfermagem": [
+"Heart Rate (Nursing)",
+"FC (Anamnese Enfermagem)"
+],
+"fr__anamnese_enfermagem": [
+"Respiratory Rate (Nursing)",
+"FR (Anamnese Enfermagem)"
+],
+"pa__anamnese_enfermagem": [
+"Blood Pressure (Nursing)",
+"PA (Anamnese Enfermagem)"
+],
+"t__anamnese_enfermagem": [
+"Temperature (Nursing)",
+"Temperatura (Anamnese Enfermagem)"
+],
+"spo2__anamnese_enfermagem": [
+"SpO2 (Nursing)",
+"SpO2 (Anamnese Enfermagem)"
+],
+"r__anamnese_enfermagem": [
+"Consciousness (Nursing)",
+"Consciência (Anamnese Enfermagem)"
+],
+"unidades_que_passou": [
+"Units Visited",
+"Unidades Visitadas"
+],
+"especialidades_que_passou": [
+"Specialties Visited",
+"Especialidades Visitadas"
+],
+"sexo": [
+"Sex",
+"Sexo"
+],
+"raca_cor": [
+"Race/Color",
+"Raça/Cor"
+],
+"faixa_etaria": [
+"Age Group",
+"Faixa Etária"
+],
+"grau_instrucao": [
+"Education Level",
+"Grau de Instrução"
+],
+"estado_civil_parceiro": [
+"Marital Status",
+"Estado Civil"
+],
+"municipio_pelotas": [
+"Municipality",
+"Município"
+]
+},
+"group_labels_pt": {
+"sexo": {
+"Feminino": "Female",
+"Masculino": "Male",
+"nan": "Not Informed"
+},
+"raca_cor": {
+"População Branca": "White Population",
+"População Negra": "Black Population",
+"Outros": "Others",
+"nan": "Not Informed"
+},
+"faixa_etaria": {
+"<50": "Under 50",
+"50-64": "50-64 years",
+"65-79": "65-79 years",
+">=80": "80 years or older",
+"nan": "Not Informed"
+},
+"grau_instrucao": {
+"Sem instrução": "No Education",
+"Ensino Fundamental Completo": "Elementary School Completed",
+"Ensino Médio Completo": "High School Completed",
+"Ensino Superior Completo": "Higher Education Completed",
+"Não informado": "Not Informed",
+"nan": "Not Informed"
+},
+"estado_civil_parceiro": {
+"Com parceiro": "With Partner",
+"Sem parceiro": "Without Partner",
+"nan": "Not Informed"
+},
+"municipio_pelotas": {
+"Pelotas": "Pelotas",
+"Outros": "Other Municipality",
+"nan": "Not Informed"
+}
+},
+"imp_sensiveis_agrupada": {},
+"_medgemma_cache": {}
+}

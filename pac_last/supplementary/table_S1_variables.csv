@@ -4,7 +4,7 @@ internacoes_ultimos_365_dias,numeric,Count of admissions in the last 365 days pr
 internacoes_ultimos_30_dias,numeric,Count of admissions in the last 30 days prior to the current admission date,Full only,Rejected by Boruta
 internacoes_ultimos_7_dias,numeric,Count of admissions in the last 7 days prior to the current admission date,Full only,Rejected by Boruta
 especialidade_internacao,text,Medical specialty of the admission,Full only,Rejected by Boruta
-primeiro_albumina,numeric,First albumin test result during admission,Full only,Selected by Boruta
+primeiro_albumina,numeric,First albumin test result during admission,Full only,Rejected by Boruta
 ultimo_albumina,numeric,Last albumin test result during admission,Full + Boruta,Selected by Boruta
 primeiro_c_reativa,numeric,First C-reactive protein test result during admission,Full + Boruta,Selected by Boruta
 ultimo_c_reativa,numeric,Last C-reactive protein test result during admission,Full + Boruta,Selected by Boruta

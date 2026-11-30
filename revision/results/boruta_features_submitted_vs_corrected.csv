@@ -1,0 +1,11 @@
+feature,submitted,corrected
+primeiro_albumina,True,False
+primeiro_c_reativa,True,True
+primeiro_ureia,True,True
+ultimo_albumina,True,True
+ultimo_c_reativa,True,True
+ultimo_creatinina,True,True
+ultimo_hemoglobina,True,True
+ultimo_leococitos_hemograma,True,True
+ultimo_sodio,True,True
+ultimo_ureia,True,True

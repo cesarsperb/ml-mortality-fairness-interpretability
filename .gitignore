@@ -9,9 +9,15 @@
 # -------------------------------------
 dataset_2022-2023/
 dataset_2024-2025/
+Datasets/
+DadosCoorte2024/
+predicoes_*.csv
+*predictions*.csv
+*.zip
 
 # ICD list (may contain internal institutional mappings)
 ListaCIDs.xlsx
+ListaCids.csv
 
 # -------------------------------------
 # TRAINED MODELS (Pickle)
